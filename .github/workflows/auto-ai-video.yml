@@ -5789,7 +5789,11 @@ jobs:
                   },
                   timeout=30
               )
+              if ai_response.status_code >= 400:
+                  print("AI HORDE HTTP:", ai_response.status_code)
+                  print("AI HORDE RESPONSE:", ai_response.text[:1000])
 
+              ai_response.raise_for_status()
               ai_response.raise_for_status()
               ai_job_id = ai_response.json().get("id")
 
@@ -7354,8 +7358,8 @@ jobs:
               "eq=eval=frame:"
               "brightness='0.035+0.025*sin(n/120)':"
               "saturation='1.25+0.15*sin(n/180)':"
-              "contrast=1.06,"
-              "hue=h='8*sin(n/240)':"
+              "contrast=1.06,"            
+              "hue=h='8*sin(n/240)',"
               "drawbox="
               "x='mod(100+t*65,1080)':"
               "y='mod(180+t*95,1920)':"
