@@ -5742,6 +5742,154 @@ jobs:
           image_url = None
           image_errors = []
 
+          # ==========================================
+          # AI画像生成を最優先：AI Horde
+          # 登録不要・無料・匿名利用
+          # ==========================================
+
+          import time
+
+          print("AI IMAGE GENERATION: START")
+
+          try:
+              ai_prompt = (
+                  "Create an original high quality vertical "
+                  "background illustration for a Japanese "
+                  "anime and video game trivia video. "
+                  "Video title: " + str(title) + ". "
+                  "Category: " + str(category) + ". "
+                  "Create a visually rich scene related to "
+                  "the topic. Vivid colors, cinematic lighting, "
+                  "beautiful detailed background, professional "
+                  "digital illustration. "
+                  "No text, no letters, no logos, no watermark."
+              )
+
+              ai_headers = {
+                  "apikey": "0000000000",
+                  "Client-Agent": "AutoJapaneseVideo:1.0:GitHubActions"
+              }
+
+              ai_response = requests.post(
+                  "https://aihorde.net/api/v2/generate/async",
+                  headers=ai_headers,
+                  json={
+                      "prompt": ai_prompt,
+                      "params": {
+                          "width": 512,
+                          "height": 768,
+                          "steps": 20,
+                          "n": 1,
+                          "cfg_scale": 7
+                      },
+                      "nsfw": False,
+                      "censor_nsfw": True,
+                      "r2": True,
+                      "slow_workers": True
+                  },
+                  timeout=30
+              )
+
+              ai_response.raise_for_status()
+              ai_job_id = ai_response.json().get("id")
+
+              if not ai_job_id:
+                  raise RuntimeError("AI Horde job ID missing")
+
+              print("AI IMAGE JOB:", ai_job_id)
+
+              ai_finished = False
+
+              for attempt in range(60):
+                  check_response = requests.get(
+                      "https://aihorde.net/api/v2/generate/check/"
+                      + ai_job_id,
+                      headers=ai_headers,
+                      timeout=20
+                  )
+
+                  check_response.raise_for_status()
+                  check_data = check_response.json()
+
+                  if check_data.get("faulted"):
+                      raise RuntimeError("AI Horde generation faulted")
+
+                  if int(check_data.get("finished", 0)) >= 1:
+                      ai_finished = True
+                      break
+
+                  time.sleep(2)
+
+              if not ai_finished:
+                  raise TimeoutError("AI image generation timed out")
+
+              status_response = requests.get(
+                  "https://aihorde.net/api/v2/generate/status/"
+                  + ai_job_id,
+                  headers=ai_headers,
+                  timeout=30
+              )
+
+              status_response.raise_for_status()
+
+              generations = status_response.json().get(
+                  "generations", []
+              )
+
+              generated_url = next(
+                  (
+                      item.get("img")
+                      for item in generations
+                      if item.get("img")
+                  ),
+                  None
+              )
+
+              if not generated_url:
+                  raise RuntimeError("Generated image URL missing")
+
+              image_response = requests.get(
+                  generated_url,
+                  timeout=60
+              )
+
+              image_response.raise_for_status()
+
+              generated_image = Image.open(
+                  BytesIO(image_response.content)
+              ).convert("RGB")
+
+              generated_image = ImageOps.fit(
+                  generated_image,
+                  (1080, 1920),
+                  method=Image.Resampling.LANCZOS
+              )
+
+              generated_image = ImageEnhance.Brightness(
+                  generated_image
+              ).enhance(1.10)
+
+              generated_image = ImageEnhance.Color(
+                  generated_image
+              ).enhance(1.18)
+
+              generated_image.save(
+                  BACKGROUND_FILE,
+                  "JPEG",
+                  quality=92
+              )
+
+              image_url = generated_url
+
+              print("AI IMAGE GENERATION: SUCCESS")
+
+          except Exception as ai_error:
+              print(
+                  "AI IMAGE GENERATION FAILED:",
+                  str(ai_error)[:300]
+              )
+              print("FALLBACK: OPENVERSE / WIKIMEDIA")
+
           # 検索語を日本語・英語の両方に拡張
           extra_keywords = []
 
