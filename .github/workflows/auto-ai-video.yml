@@ -7185,25 +7185,47 @@ jobs:
           ass_path = ass_path.replace(":", "\\:")
           ass_path = ass_path.replace("'", "\\'")
 
-          # 実際の動画にも静止画にも動きを加える
-          # 動きは強めつつ、急な揺れは避ける
+
+          # ==========================================
+          # 無料の動的背景演出
+          # ズーム・カメラ移動・色調変化・光の粒子
+          # ==========================================
+
           video_filter = (
               "scale=2160:3840:"
               "force_original_aspect_ratio=increase,"
               "crop=2160:3840,"
               "zoompan="
-              "z='1.06+0.06*sin(on/240)':"
-              "x='iw/2-(iw/zoom/2)+55*sin(on/150)':"
-              "y='ih/2-(ih/zoom/2)+35*sin(on/190)':"
+              "z='1.04+0.10*(0.5-0.5*cos(on/180))':"
+              "x='iw/2-(iw/zoom/2)+75*sin(on/180)':"
+              "y='ih/2-(ih/zoom/2)+55*cos(on/240)':"
               "d=1:"
               "s=1080x1920:"
               "fps=30,"
               "setsar=1,"
-              "eq=brightness=0.05:"
-              "saturation=1.18:"
-              "contrast=1.03,"
+              "eq=eval=frame:"
+              "brightness='0.035+0.025*sin(n/120)':"
+              "saturation='1.25+0.15*sin(n/180)':"
+              "contrast=1.06,"
+              "hue=h='8*sin(n/240)':"
+              "drawbox="
+              "x='mod(100+t*65,1080)':"
+              "y='mod(180+t*95,1920)':"
+              "w=7:h=7:"
+              "color=white@0.22:t=fill,"
+              "drawbox="
+              "x='mod(650+t*45,1080)':"
+              "y='mod(700+t*70,1920)':"
+              "w=5:h=5:"
+              "color=white@0.18:t=fill,"
+              "drawbox="
+              "x='mod(350+t*55,1080)':"
+              "y='mod(1200+t*60,1920)':"
+              "w=6:h=6:"
+              "color=white@0.20:t=fill,"
               f"ass='{ass_path}'"
           )
+
 
           # 背景入力を選択する
           if background_video_found:
