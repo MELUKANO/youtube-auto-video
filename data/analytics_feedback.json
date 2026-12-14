@@ -1,28 +1,18 @@
 {
   "channel_id": "UCatosUXnN66EsQM2EfgPpcQ",
   "channel_title": "ああああ@    ランニング・読書・仕事で人生を変える、マラソンサブスリー目指す",
-  "updated_at_jst": "2026-12-14T04:39:16.598467+09:00",
+  "updated_at_jst": "2026-12-15T06:52:36.916623+09:00",
   "data_sources": {
     "daily_channel_analytics": "YouTube Analytics API",
     "video_metadata_and_statistics": "YouTube Data API"
   },
   "period": {
-    "start": "2026-10-15",
-    "end": "2026-12-13",
+    "start": "2026-10-16",
+    "end": "2026-12-14",
     "timezone": "Asia/Tokyo"
   },
-  "daily_data_count": 57,
+  "daily_data_count": 58,
   "daily_data": [
-    {
-      "day": "2026-10-15",
-      "views": 93,
-      "watch_minutes": 32.0,
-      "average_view_seconds": 53.0,
-      "subscribers_gained": 0,
-      "subscribers_lost": 0,
-      "likes": 0,
-      "comments": 0
-    },
     {
       "day": "2026-10-16",
       "views": 193,
@@ -575,26 +565,46 @@
     },
     {
       "day": "2026-12-10",
-      "views": 5355,
-      "watch_minutes": 752.0,
+      "views": 5332,
+      "watch_minutes": 751.0,
       "average_view_seconds": 19.0,
       "subscribers_gained": 1,
       "subscribers_lost": 1,
       "likes": 8,
       "comments": 0
+    },
+    {
+      "day": "2026-12-11",
+      "views": 5811,
+      "watch_minutes": 562.0,
+      "average_view_seconds": 12.0,
+      "subscribers_gained": 3,
+      "subscribers_lost": 2,
+      "likes": 9,
+      "comments": 0
+    },
+    {
+      "day": "2026-12-12",
+      "views": 5629,
+      "watch_minutes": 642.0,
+      "average_view_seconds": 14.0,
+      "subscribers_gained": 1,
+      "subscribers_lost": 1,
+      "likes": 13,
+      "comments": 1
     }
   ],
   "comparison": {
     "comparison_available": false,
     "previous_3_days": [
-      "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "recent_3_days": [
-      "2026-12-11",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "daily_views_previous_3_days": null,
     "daily_views_last_3_days": null,
@@ -607,21 +617,10 @@
       "published_at": "2026-12-10T11:28:36Z",
       "duration_iso": "PT41S",
       "duration_seconds": 41,
-      "views": 1240,
+      "views": 1245,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=L2KsOsqoxz8"
-    },
-    {
-      "video_id": "ObTGq5WKv4M",
-      "title": "サントリー×ドラクエコラボ！9体のモンスターボトルキャップを数量限定で配布開始",
-      "published_at": "2026-12-06T17:50:58Z",
-      "duration_iso": "PT43S",
-      "duration_seconds": 43,
-      "views": 1167,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=ObTGq5WKv4M"
     },
     {
       "video_id": "ix6_tajTjH4",
@@ -635,6 +634,17 @@
       "url": "https://www.youtube.com/watch?v=ix6_tajTjH4"
     },
     {
+      "video_id": "nK3Sz-EEH64",
+      "title": "2027 年夏公開『映画クレヨンしんちゃん ちちんおプイプイ！魔法のアホーニューワールド』しんのすけが魔法使いに！？",
+      "published_at": "2026-12-12T12:36:14Z",
+      "duration_iso": "PT40S",
+      "duration_seconds": 40,
+      "views": 1143,
+      "likes": 4,
+      "comments": 1,
+      "url": "https://www.youtube.com/watch?v=nK3Sz-EEH64"
+    },
+    {
       "video_id": "8hewkgfltRI",
       "title": "2027 年夏公開！『ポケモン：ワイルドカード』で現実の日本横断バトル開始",
       "published_at": "2026-12-09T18:55:26Z",
@@ -646,26 +656,26 @@
       "url": "https://www.youtube.com/watch?v=8hewkgfltRI"
     },
     {
-      "video_id": "qncYZ_FFuNA",
-      "title": "モンハンワイルズアセンダンスベータテスト14 時から！引継ぎ特典と対象外 Switch2 注意",
-      "published_at": "2026-12-13T03:20:18Z",
-      "duration_iso": "PT31S",
-      "duration_seconds": 31,
-      "views": 1133,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=qncYZ_FFuNA"
-    },
-    {
       "video_id": "i2Sd1yKnfbI",
       "title": "約 7 年ぶり映画『ワイルドカード』2027 年夏公開！現実世界で博多橋上ポケカバトルから日本横断旅が始まる",
       "published_at": "2026-12-09T03:38:59Z",
       "duration_iso": "PT39S",
       "duration_seconds": 39,
-      "views": 1126,
+      "views": 1128,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=i2Sd1yKnfbI"
+    },
+    {
+      "video_id": "qncYZ_FFuNA",
+      "title": "モンハンワイルズアセンダンスベータテスト14 時から！引継ぎ特典と対象外 Switch2 注意",
+      "published_at": "2026-12-13T03:20:18Z",
+      "duration_iso": "PT31S",
+      "duration_seconds": 31,
+      "views": 1127,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=qncYZ_FFuNA"
     },
     {
       "video_id": "U0t5XRPSCJ0",
@@ -673,7 +683,7 @@
       "published_at": "2026-12-10T18:22:24Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 1117,
+      "views": 1121,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=U0t5XRPSCJ0"
@@ -684,10 +694,21 @@
       "published_at": "2026-12-11T07:17:06Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 1098,
+      "views": 1099,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Unm9g8_CWp4"
+    },
+    {
+      "video_id": "eyGiUcLABu8",
+      "title": "ややこしい」 boosts は意外と簡単！モンスターハンターワイルズアセンダンスのオープンベータで試しました",
+      "published_at": "2026-12-14T05:06:08Z",
+      "duration_iso": "PT46S",
+      "duration_seconds": 46,
+      "views": 1092,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=eyGiUcLABu8"
     },
     {
       "video_id": "_vl8oi7TSVA",
@@ -695,21 +716,10 @@
       "published_at": "2026-12-10T20:49:16Z",
       "duration_iso": "PT28S",
       "duration_seconds": 28,
-      "views": 1076,
+      "views": 1077,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=_vl8oi7TSVA"
-    },
-    {
-      "video_id": "VewDhJfV76o",
-      "title": "ギルティ炭酸 NOPE×ドラクエボトルキャップの受注販売で全 7 種が手に入る！",
-      "published_at": "2026-12-06T19:23:07Z",
-      "duration_iso": "PT52S",
-      "duration_seconds": 52,
-      "views": 1071,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=VewDhJfV76o"
     }
   ],
   "all_videos": [
@@ -719,21 +729,10 @@
       "published_at": "2026-12-10T11:28:36Z",
       "duration_iso": "PT41S",
       "duration_seconds": 41,
-      "views": 1240,
+      "views": 1245,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=L2KsOsqoxz8"
-    },
-    {
-      "video_id": "ObTGq5WKv4M",
-      "title": "サントリー×ドラクエコラボ！9体のモンスターボトルキャップを数量限定で配布開始",
-      "published_at": "2026-12-06T17:50:58Z",
-      "duration_iso": "PT43S",
-      "duration_seconds": 43,
-      "views": 1167,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=ObTGq5WKv4M"
     },
     {
       "video_id": "ix6_tajTjH4",
@@ -747,6 +746,17 @@
       "url": "https://www.youtube.com/watch?v=ix6_tajTjH4"
     },
     {
+      "video_id": "nK3Sz-EEH64",
+      "title": "2027 年夏公開『映画クレヨンしんちゃん ちちんおプイプイ！魔法のアホーニューワールド』しんのすけが魔法使いに！？",
+      "published_at": "2026-12-12T12:36:14Z",
+      "duration_iso": "PT40S",
+      "duration_seconds": 40,
+      "views": 1143,
+      "likes": 4,
+      "comments": 1,
+      "url": "https://www.youtube.com/watch?v=nK3Sz-EEH64"
+    },
+    {
       "video_id": "8hewkgfltRI",
       "title": "2027 年夏公開！『ポケモン：ワイルドカード』で現実の日本横断バトル開始",
       "published_at": "2026-12-09T18:55:26Z",
@@ -758,26 +768,26 @@
       "url": "https://www.youtube.com/watch?v=8hewkgfltRI"
     },
     {
-      "video_id": "qncYZ_FFuNA",
-      "title": "モンハンワイルズアセンダンスベータテスト14 時から！引継ぎ特典と対象外 Switch2 注意",
-      "published_at": "2026-12-13T03:20:18Z",
-      "duration_iso": "PT31S",
-      "duration_seconds": 31,
-      "views": 1133,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=qncYZ_FFuNA"
-    },
-    {
       "video_id": "i2Sd1yKnfbI",
       "title": "約 7 年ぶり映画『ワイルドカード』2027 年夏公開！現実世界で博多橋上ポケカバトルから日本横断旅が始まる",
       "published_at": "2026-12-09T03:38:59Z",
       "duration_iso": "PT39S",
       "duration_seconds": 39,
-      "views": 1126,
+      "views": 1128,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=i2Sd1yKnfbI"
+    },
+    {
+      "video_id": "qncYZ_FFuNA",
+      "title": "モンハンワイルズアセンダンスベータテスト14 時から！引継ぎ特典と対象外 Switch2 注意",
+      "published_at": "2026-12-13T03:20:18Z",
+      "duration_iso": "PT31S",
+      "duration_seconds": 31,
+      "views": 1127,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=qncYZ_FFuNA"
     },
     {
       "video_id": "U0t5XRPSCJ0",
@@ -785,7 +795,7 @@
       "published_at": "2026-12-10T18:22:24Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 1117,
+      "views": 1121,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=U0t5XRPSCJ0"
@@ -796,10 +806,21 @@
       "published_at": "2026-12-11T07:17:06Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 1098,
+      "views": 1099,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Unm9g8_CWp4"
+    },
+    {
+      "video_id": "eyGiUcLABu8",
+      "title": "ややこしい」 boosts は意外と簡単！モンスターハンターワイルズアセンダンスのオープンベータで試しました",
+      "published_at": "2026-12-14T05:06:08Z",
+      "duration_iso": "PT46S",
+      "duration_seconds": 46,
+      "views": 1092,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=eyGiUcLABu8"
     },
     {
       "video_id": "_vl8oi7TSVA",
@@ -807,21 +828,10 @@
       "published_at": "2026-12-10T20:49:16Z",
       "duration_iso": "PT28S",
       "duration_seconds": 28,
-      "views": 1076,
+      "views": 1077,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=_vl8oi7TSVA"
-    },
-    {
-      "video_id": "VewDhJfV76o",
-      "title": "ギルティ炭酸 NOPE×ドラクエボトルキャップの受注販売で全 7 種が手に入る！",
-      "published_at": "2026-12-06T19:23:07Z",
-      "duration_iso": "PT52S",
-      "duration_seconds": 52,
-      "views": 1071,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=VewDhJfV76o"
     },
     {
       "video_id": "Fi9gpjUBzOw",
@@ -829,32 +839,10 @@
       "published_at": "2026-12-13T10:29:56Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 1068,
+      "views": 1070,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Fi9gpjUBzOw"
-    },
-    {
-      "video_id": "b0-ydowcA0k",
-      "title": "24 本で超巨大クッション！『ドラクエ』×サントリーキャンペーンの詳細と注意点を解説",
-      "published_at": "2026-12-06T13:19:50Z",
-      "duration_iso": "PT46S",
-      "duration_seconds": 46,
-      "views": 1065,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=b0-ydowcA0k"
-    },
-    {
-      "video_id": "q93tZ2Q36ms",
-      "title": "呪術廻戦日車領域展開ジャッジマンゆらゆら！パンダ押すと音鳴る新グッズ",
-      "published_at": "2026-12-06T04:03:47Z",
-      "duration_iso": "PT38S",
-      "duration_seconds": 38,
-      "views": 1064,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=q93tZ2Q36ms"
     },
     {
       "video_id": "ICAMUxXwRfg",
@@ -868,6 +856,17 @@
       "url": "https://www.youtube.com/watch?v=ICAMUxXwRfg"
     },
     {
+      "video_id": "WNbk6ZCvyms",
+      "title": "モンハンワイルズアセンダンスβテスト開始！フワフワクイナとニンテンドースイッチ2非対応の意外な理由",
+      "published_at": "2026-12-14T00:46:34Z",
+      "duration_iso": "PT29S",
+      "duration_seconds": 29,
+      "views": 1038,
+      "likes": 2,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=WNbk6ZCvyms"
+    },
+    {
       "video_id": "IgOCEDXVaBk",
       "title": "ドラクエ×伝統工芸品！スライム江戸木目人形が 3 万 8500 円で先行販売されます",
       "published_at": "2026-12-10T01:43:07Z",
@@ -879,15 +878,15 @@
       "url": "https://www.youtube.com/watch?v=IgOCEDXVaBk"
     },
     {
-      "video_id": "6j7Wr7K4IgY",
-      "title": "Nintendo Switch 2「モンスターハンターワイルズ」体験版はオフラインだけ？",
-      "published_at": "2026-12-06T14:38:55Z",
-      "duration_iso": "PT49S",
-      "duration_seconds": 49,
-      "views": 1035,
-      "likes": 1,
+      "video_id": "S44J3nLnU38",
+      "title": "ポケモン NOCTURNE 高級ホテル感で金欠確定！夜行性グッズ販売開始",
+      "published_at": "2026-12-07T04:22:23Z",
+      "duration_iso": "PT37S",
+      "duration_seconds": 37,
+      "views": 1033,
+      "likes": 2,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=6j7Wr7K4IgY"
+      "url": "https://www.youtube.com/watch?v=S44J3nLnU38"
     },
     {
       "video_id": "ucaBsHabHVo",
@@ -901,15 +900,26 @@
       "url": "https://www.youtube.com/watch?v=ucaBsHabHVo"
     },
     {
-      "video_id": "S44J3nLnU38",
-      "title": "ポケモン NOCTURNE 高級ホテル感で金欠確定！夜行性グッズ販売開始",
-      "published_at": "2026-12-07T04:22:23Z",
-      "duration_iso": "PT37S",
-      "duration_seconds": 37,
-      "views": 1031,
+      "video_id": "W9BA52jpslc",
+      "title": "ファミマ×マイクラ！2 個買うとアクリルオーナメントがもらえるが、クリーパーのスタンドライトは抽選で終了要注意",
+      "published_at": "2026-12-13T14:32:33Z",
+      "duration_iso": "PT34S",
+      "duration_seconds": 34,
+      "views": 1030,
       "likes": 2,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=S44J3nLnU38"
+      "url": "https://www.youtube.com/watch?v=W9BA52jpslc"
+    },
+    {
+      "video_id": "A65X5kM5v_4",
+      "title": "ファミマ×マイクラ、クリスマスカラーグッズ全 5 種を公開！",
+      "published_at": "2026-12-12T15:49:20Z",
+      "duration_iso": "PT35S",
+      "duration_seconds": 35,
+      "views": 1029,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=A65X5kM5v_4"
     },
     {
       "video_id": "0s6LnmhP5k0",
@@ -917,32 +927,21 @@
       "published_at": "2026-12-10T00:09:03Z",
       "duration_iso": "PT47S",
       "duration_seconds": 47,
-      "views": 1029,
+      "views": 1028,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=0s6LnmhP5k0"
     },
     {
-      "video_id": "IW_HrCz0cow",
-      "title": "悟空とフリーザが拳を交える激突シーンとベジータの表情を公開！",
-      "published_at": "2026-12-06T21:51:40Z",
-      "duration_iso": "PT57S",
-      "duration_seconds": 57,
-      "views": 1025,
-      "likes": 0,
+      "video_id": "qChC7zi2JIU",
+      "title": "ファミマの「マインクラフト」キャンペーンでアクリルオーナメントやクリーパーのライトが当たる理由",
+      "published_at": "2026-12-12T04:19:52Z",
+      "duration_iso": "PT27S",
+      "duration_seconds": 27,
+      "views": 1026,
+      "likes": 1,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=IW_HrCz0cow"
-    },
-    {
-      "video_id": "W9BA52jpslc",
-      "title": "ファミマ×マイクラ！2 個買うとアクリルオーナメントがもらえるが、クリーパーのスタンドライトは抽選で終了要注意",
-      "published_at": "2026-12-13T14:32:33Z",
-      "duration_iso": "PT34S",
-      "duration_seconds": 34,
-      "views": 1023,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=W9BA52jpslc"
+      "url": "https://www.youtube.com/watch?v=qChC7zi2JIU"
     },
     {
       "video_id": "BttTpqL5p9k",
@@ -950,21 +949,10 @@
       "published_at": "2026-12-11T16:34:39Z",
       "duration_iso": "PT31S",
       "duration_seconds": 31,
-      "views": 1021,
+      "views": 1019,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=BttTpqL5p9k"
-    },
-    {
-      "video_id": "SW3Z1Scuz3k",
-      "title": "鬼滅の刃甘露寺蜜璃フィギュア 痣発現時も再現！布刀で躍動感あるポーズ",
-      "published_at": "2026-12-06T02:50:14Z",
-      "duration_iso": "PT50S",
-      "duration_seconds": 50,
-      "views": 1015,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=SW3Z1Scuz3k"
     },
     {
       "video_id": "pPNSemAdkIw",
@@ -972,7 +960,7 @@
       "published_at": "2026-12-09T16:49:37Z",
       "duration_iso": "PT39S",
       "duration_seconds": 39,
-      "views": 1009,
+      "views": 1012,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=pPNSemAdkIw"
@@ -983,21 +971,10 @@
       "published_at": "2026-12-07T16:54:19Z",
       "duration_iso": "PT41S",
       "duration_seconds": 41,
-      "views": 1008,
+      "views": 1009,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=tV802toHuzE"
-    },
-    {
-      "video_id": "pMib78VO0Ks",
-      "title": "ファミマ初！『Minecraft』グッズ集めるキャンペーン 12/15 スタート",
-      "published_at": "2026-12-11T19:45:50Z",
-      "duration_iso": "PT29S",
-      "duration_seconds": 29,
-      "views": 1003,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=pMib78VO0Ks"
     },
     {
       "video_id": "5ysPamP_caA",
@@ -1027,32 +1004,21 @@
       "published_at": "2026-12-09T12:46:57Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 1000,
+      "views": 1001,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=BJr9jRBQJNI"
     },
     {
-      "video_id": "A65X5kM5v_4",
-      "title": "ファミマ×マイクラ、クリスマスカラーグッズ全 5 種を公開！",
-      "published_at": "2026-12-12T15:49:20Z",
-      "duration_iso": "PT35S",
-      "duration_seconds": 35,
+      "video_id": "pMib78VO0Ks",
+      "title": "ファミマ初！『Minecraft』グッズ集めるキャンペーン 12/15 スタート",
+      "published_at": "2026-12-11T19:45:50Z",
+      "duration_iso": "PT29S",
+      "duration_seconds": 29,
       "views": 999,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=A65X5kM5v_4"
-    },
-    {
-      "video_id": "qChC7zi2JIU",
-      "title": "ファミマの「マインクラフト」キャンペーンでアクリルオーナメントやクリーパーのライトが当たる理由",
-      "published_at": "2026-12-12T04:19:52Z",
-      "duration_iso": "PT27S",
-      "duration_seconds": 27,
-      "views": 997,
       "likes": 1,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=qChC7zi2JIU"
+      "url": "https://www.youtube.com/watch?v=pMib78VO0Ks"
     },
     {
       "video_id": "dP-s-3qhq2E",
@@ -1060,54 +1026,10 @@
       "published_at": "2026-12-08T00:33:05Z",
       "duration_iso": "PT55S",
       "duration_seconds": 55,
-      "views": 994,
+      "views": 995,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=dP-s-3qhq2E"
-    },
-    {
-      "video_id": "9zz42YzlZ80",
-      "title": "USJ「名探偵コナン・ワールド」2027年工藤新一がゲストに潜る！チケット本日発売",
-      "published_at": "2026-12-11T05:55:13Z",
-      "duration_iso": "PT31S",
-      "duration_seconds": 31,
-      "views": 988,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=9zz42YzlZ80"
-    },
-    {
-      "video_id": "nK3Sz-EEH64",
-      "title": "2027 年夏公開『映画クレヨンしんちゃん ちちんおプイプイ！魔法のアホーニューワールド』しんのすけが魔法使いに！？",
-      "published_at": "2026-12-12T12:36:14Z",
-      "duration_iso": "PT40S",
-      "duration_seconds": 40,
-      "views": 986,
-      "likes": 3,
-      "comments": 1,
-      "url": "https://www.youtube.com/watch?v=nK3Sz-EEH64"
-    },
-    {
-      "video_id": "g9VPN0idAvM",
-      "title": "悟空ブルー姿激変！最新話ラスト演出神すぎ",
-      "published_at": "2026-12-07T09:50:16Z",
-      "duration_iso": "PT52S",
-      "duration_seconds": 52,
-      "views": 971,
-      "likes": 2,
-      "comments": 1,
-      "url": "https://www.youtube.com/watch?v=g9VPN0idAvM"
-    },
-    {
-      "video_id": "EQxBJDVTQWk",
-      "title": "ポケモンジェット第1便が就航！ピカチュウら 31 匹が式典に集結し能登空港へ出発した",
-      "published_at": "2026-12-12T20:48:07Z",
-      "duration_iso": "PT34S",
-      "duration_seconds": 34,
-      "views": 838,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=EQxBJDVTQWk"
     },
     {
       "video_id": "p7DsCDPYbA0",
@@ -1115,10 +1037,65 @@
       "published_at": "2026-12-13T17:36:12Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 670,
+      "views": 994,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=p7DsCDPYbA0"
+    },
+    {
+      "video_id": "9zz42YzlZ80",
+      "title": "USJ「名探偵コナン・ワールド」2027年工藤新一がゲストに潜る！チケット本日発売",
+      "published_at": "2026-12-11T05:55:13Z",
+      "duration_iso": "PT31S",
+      "duration_seconds": 31,
+      "views": 989,
+      "likes": 4,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=9zz42YzlZ80"
+    },
+    {
+      "video_id": "g9VPN0idAvM",
+      "title": "悟空ブルー姿激変！最新話ラスト演出神すぎ",
+      "published_at": "2026-12-07T09:50:16Z",
+      "duration_iso": "PT52S",
+      "duration_seconds": 52,
+      "views": 972,
+      "likes": 2,
+      "comments": 1,
+      "url": "https://www.youtube.com/watch?v=g9VPN0idAvM"
+    },
+    {
+      "video_id": "dMM3JmnQgbw",
+      "title": "マインクラフト×ファミマ初コラボ、クリスマスツリー飾れるアクリルオーナメントとブロックシールがもらえる",
+      "published_at": "2026-12-13T20:02:15Z",
+      "duration_iso": "PT25S",
+      "duration_seconds": 25,
+      "views": 963,
+      "likes": 5,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=dMM3JmnQgbw"
+    },
+    {
+      "video_id": "EQxBJDVTQWk",
+      "title": "ポケモンジェット第1便が就航！ピカチュウら 31 匹が式典に集結し能登空港へ出発した",
+      "published_at": "2026-12-12T20:48:07Z",
+      "duration_iso": "PT34S",
+      "duration_seconds": 34,
+      "views": 872,
+      "likes": 4,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=EQxBJDVTQWk"
+    },
+    {
+      "video_id": "gDq6BD65v3A",
+      "title": "ボンボンドロップシール×ドラクエ、1 月 25 日からスライムぷっくりシール登場！",
+      "published_at": "2026-12-14T19:08:36Z",
+      "duration_iso": "PT27S",
+      "duration_seconds": 27,
+      "views": 729,
+      "likes": 3,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=gDq6BD65v3A"
     },
     {
       "video_id": "_tq58HwMjvU",
@@ -1126,10 +1103,21 @@
       "published_at": "2026-12-09T11:14:12Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 670,
+      "views": 672,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=_tq58HwMjvU"
+    },
+    {
+      "video_id": "SctzN3VozQg",
+      "title": "マクドナルドと『鬼滅の刃』コラボ、伊之助フィギュアが小物入れに化ける",
+      "published_at": "2026-12-14T02:41:03Z",
+      "duration_iso": "PT33S",
+      "duration_seconds": 33,
+      "views": 468,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=SctzN3VozQg"
     },
     {
       "video_id": "axbpI00j1LM",
@@ -1137,10 +1125,21 @@
       "published_at": "2026-12-12T18:09:43Z",
       "duration_iso": "PT29S",
       "duration_seconds": 29,
-      "views": 301,
+      "views": 299,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=axbpI00j1LM"
+    },
+    {
+      "video_id": "X_UEYEpqQjY",
+      "title": "ファミマでマイクラグッズ入手！12 月 15 日スタートアクリルオーナメント同時購入でゲット",
+      "published_at": "2026-12-14T15:44:55Z",
+      "duration_iso": "PT31S",
+      "duration_seconds": 31,
+      "views": 289,
+      "likes": 2,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=X_UEYEpqQjY"
     },
     {
       "video_id": "bnaOwr954nI",
@@ -1152,6 +1151,17 @@
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=bnaOwr954nI"
+    },
+    {
+      "video_id": "tHAMAAG3ZHA",
+      "title": "ファミマ×マイクラ限定オーナメント、12 月 15 日開幕！",
+      "published_at": "2026-12-14T10:55:19Z",
+      "duration_iso": "PT24S",
+      "duration_seconds": 24,
+      "views": 188,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=tHAMAAG3ZHA"
     },
     {
       "video_id": "B1zlM-l9BpA",
@@ -1176,6 +1186,17 @@
       "url": "https://www.youtube.com/watch?v=WXWvTiTzkeg"
     },
     {
+      "video_id": "DaOZCLOlPpU",
+      "title": "12星座の恋愛傾向を楽しむための基礎知識",
+      "published_at": "2026-12-13T09:02:23Z",
+      "duration_iso": "PT4M3S",
+      "duration_seconds": 243,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=DaOZCLOlPpU"
+    },
+    {
       "video_id": "7jeE_WjXWZs",
       "title": "骨だけじゃないカルシウムの重要な働き",
       "published_at": "2026-12-08T07:04:41Z",
@@ -1185,17 +1206,6 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=7jeE_WjXWZs"
-    },
-    {
-      "video_id": "DaOZCLOlPpU",
-      "title": "12星座の恋愛傾向を楽しむための基礎知識",
-      "published_at": "2026-12-13T09:02:23Z",
-      "duration_iso": "PT4M3S",
-      "duration_seconds": 243,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=DaOZCLOlPpU"
     },
     {
       "video_id": "RzF0Z_hprc8",
