@@ -313,13 +313,149 @@ def fetch_feed(url, limit=20):
     return []
 
 
-def is_recent(title, recent_keys):
-    key = normalize(title)
-    for old in recent_keys:
-        if not key or not old:
-            continue
-        if key in old or old in key or SequenceMatcher(None, key, old).ratio() >= 0.82:
+def franchise_tags(text):
+    value = normalize(text)
+
+    aliases = {
+        "minecraft": ["minecraft", "マインクラフト", "マイクラ"],
+        "familymart": ["ファミリーマート", "ファミマ"],
+        "monster_hunter": ["モンスターハンター", "モンハン", "monsterhunter"],
+        "pokemon": ["ポケットモンスター", "ポケモン", "pokemon"],
+        "dragon_quest": ["ドラゴンクエスト", "ドラクエ"],
+        "demon_slayer": ["鬼滅の刃", "鬼滅"],
+        "one_piece": ["ワンピース", "onepiece"],
+        "naruto": ["naruto", "ナルト"],
+        "zelda": ["ゼルダの伝説", "ゼルダ"],
+        "mario": ["スーパーマリオ", "マリオ"],
+        "conan": ["名探偵コナン", "コナン"],
+        "kirby": ["星のカービィ", "カービィ"],
+        "dragon_ball": ["ドラゴンボール"]
+    }
+
+    found = []
+
+    for franchise, names in aliases.items():
+        if any(normalize(name) in value for name in names):
+            found.append(franchise)
+
+    return found
+
+
+def topic_grams(text):
+    value = normalize(text)[:1500]
+    grams = set()
+
+    for size in (2, 3):
+        for index in range(len(value) - size + 1):
+            grams.add(value[index:index + size])
+
+    return grams
+
+
+def is_recent(candidate, previous_history):
+    title = normalize(candidate.get("title", ""))
+    summary = normalize(candidate.get("summary", ""))
+    combined = title + summary
+
+    if not title:
+        return True
+
+    candidate_url = str(
+        candidate.get("link", "")
+    ).split("?")[0].rstrip("/")
+
+    candidate_franchises = set(
+        franchise_tags(
+            candidate.get("title", "") + " " +
+            candidate.get("summary", "")
+        )
+    )
+
+    candidate_grams = topic_grams(combined)
+    now = datetime.now(JST)
+
+    for previous in previous_history:
+        old_title = normalize(
+            previous.get("topic", "")
+        )
+
+        old_summary = normalize(
+            previous.get("summary", "")
+        )
+
+        old_combined = old_title + old_summary
+
+        old_url = str(
+            previous.get("link", "")
+        ).split("?")[0].rstrip("/")
+
+        # 同じ記事URLは再投稿しない
+        if candidate_url and old_url and candidate_url == old_url:
+            print("DUPLICATE URL:", candidate.get("title", "")[:80])
             return True
+
+        if not old_title:
+            continue
+
+        # タイトルがほぼ同じ
+        if (
+            title in old_title
+            or old_title in title
+            or SequenceMatcher(
+                None, title, old_title
+            ).ratio() >= 0.78
+        ):
+            print("DUPLICATE TITLE:", candidate.get("title", "")[:80])
+            return True
+
+        # タイトルと記事要約の内容が似ている
+        old_grams = topic_grams(old_combined)
+        shared = candidate_grams & old_grams
+
+        overlap = len(shared) / max(
+            1,
+            min(len(candidate_grams), len(old_grams))
+        )
+
+        if len(shared) >= 20 and overlap >= 0.22:
+            print(
+                "DUPLICATE CONTENT:",
+                candidate.get("title", "")[:80],
+                round(overlap, 3)
+            )
+            return True
+
+        # 同じ作品への投稿が48時間以内に集中しないようにする
+        old_franchises = set(
+            previous.get(
+                "franchises",
+                franchise_tags(
+                    previous.get("topic", "") + " " +
+                    previous.get("summary", "")
+                )
+            )
+        )
+
+        old_date = parse_date(
+            previous.get("date", "")
+        )
+
+        if old_date:
+            age_hours = (
+                now - old_date.astimezone(JST)
+            ).total_seconds() / 3600
+
+            if (
+                0 <= age_hours < 48
+                and candidate_franchises
+                and candidate_franchises & old_franchises
+            ):
+                print(
+                    "FRANCHISE ROTATION:",
+                    candidate.get("title", "")[:80]
+                )
+                return True
+
     return False
 
 
@@ -613,16 +749,26 @@ def main():
         len(source_ready_candidates)
     )
 
-    recent_keys = [
-        normalize(x.get("topic", ""))
-        for x in history[-7:]
-        if isinstance(x, dict)
-    ]
+    cutoff = datetime.now(JST) - timedelta(days=30)
+
+    recent_history = []
+
+    for record in history[-300:]:
+        if not isinstance(record, dict):
+            continue
+
+        old_date = parse_date(record.get("date", ""))
+
+        if old_date and old_date.astimezone(JST) >= cutoff:
+            recent_history.append(record)
 
     available = [
-        x for x in source_ready_candidates
-        if not is_recent(x["title"], recent_keys)
+        item for item in source_ready_candidates
+        if not is_recent(item, recent_history)
     ]
+
+    print("TOPIC HISTORY CHECKED:", len(recent_history))
+    print("DUPLICATE FILTERED:", len(source_ready_candidates) - len(available))
 
     if not available:
         raise RuntimeError(
@@ -736,6 +882,12 @@ def main():
 
     history.append({
         "topic": topic,
+        "summary": selected.get("summary", ""),
+        "link": selected.get("link", ""),
+        "franchises": franchise_tags(
+            topic + " " + selected.get("summary", "")
+        ),
+        "genre": selected.get("genre", ""),
         "date": now.isoformat(timespec="seconds")
     })
 
