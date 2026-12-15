@@ -5815,7 +5815,7 @@ jobs:
                           "steps": 8,
                           "n": 1,
                           "cfg_scale": 5.5,
-                          "seed": random.randrange(1, 2147483647)
+                          "seed": str(random.randrange(1, 2147483647))
                       },
                       "nsfw": False,
                       "censor_nsfw": True,
