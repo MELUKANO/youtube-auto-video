@@ -5839,7 +5839,7 @@ jobs:
 
               ai_finished = False
 
-              for attempt in range(60):
+              for attempt in range(180):
                   check_response = requests.get(
                       "https://aihorde.net/api/v2/generate/check/"
                       + ai_job_id,
