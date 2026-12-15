@@ -5820,7 +5820,7 @@ jobs:
                       "nsfw": False,
                       "censor_nsfw": True,
                       "r2": True,
-                      "slow_workers": True
+                      "slow_workers": False
                   },
                   timeout=30
               )
