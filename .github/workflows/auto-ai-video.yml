@@ -5752,17 +5752,51 @@ jobs:
           print("AI IMAGE GENERATION: START")
 
           try:
+              visual_styles = [
+                  "fantasy game concept art, magical ruins and glowing crystals",
+                  "cinematic anime-inspired landscape, dramatic clouds and distant city",
+                  "vibrant arcade game world, neon lights and futuristic architecture",
+                  "mysterious ancient temple, dramatic shadows and glowing symbols",
+                  "underwater fantasy world, coral reefs and blue light rays",
+                  "outer space nebula, planets and spectacular cosmic scenery",
+                  "lush enchanted forest, giant trees and magical atmosphere",
+                  "epic volcanic battlefield, lava and dramatic orange lighting",
+                  "peaceful Japanese countryside, vivid seasonal scenery",
+                  "futuristic cyber city, colorful holographic lights"
+              ]
+
+              color_styles = [
+                  "vivid blue and purple",
+                  "bright orange and turquoise",
+                  "emerald green and gold",
+                  "pink and deep blue",
+                  "red and black dramatic contrast",
+                  "pastel rainbow colors",
+                  "golden sunset colors"
+              ]
+
+              camera_styles = [
+                  "wide cinematic establishing shot",
+                  "dramatic low angle perspective",
+                  "bird's eye view",
+                  "deep perspective with a distant focal point",
+                  "dynamic diagonal composition"
+              ]
+
               ai_prompt = (
-                  "Create an original high quality vertical "
-                  "background illustration for a Japanese "
-                  "anime and video game trivia video. "
-                  "Video title: " + str(title) + ". "
-                  "Category: " + str(category) + ". "
-                  "Create a visually rich scene related to "
-                  "the topic. Vivid colors, cinematic lighting, "
-                  "beautiful detailed background, professional "
-                  "digital illustration. "
-                  "No text, no letters, no logos, no watermark."
+                  "Create a completely original vertical background "
+                  "illustration for a Japanese game and anime trivia video. "
+                  "Main topic: " + str(title) + ". "
+                  "Related subject: " + str(topic) + ". "
+                  + random.choice(visual_styles) + ". "
+                  + random.choice(color_styles) + ". "
+                  + random.choice(camera_styles) + ". "
+                  "Make the scene visually rich, bright, detailed and "
+                  "dramatically different from ordinary stock photos. "
+                  "Use layered depth, atmospheric lighting and strong "
+                  "visual composition. "
+                  "No text, no letters, no logos, no watermark, "
+                  "no repeated template."
               )
 
               ai_headers = {
@@ -5776,11 +5810,12 @@ jobs:
                   json={
                       "prompt": ai_prompt,
                       "params": {
-                          "width": 512,
-                          "height": 768,
-                          "steps": 20,
+                          "width": 384,
+                          "height": 576,
+                          "steps": 8,
                           "n": 1,
-                          "cfg_scale": 7
+                          "cfg_scale": 5.5,
+                          "seed": random.randrange(1, 2147483647)
                       },
                       "nsfw": False,
                       "censor_nsfw": True,
