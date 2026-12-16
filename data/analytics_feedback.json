@@ -1,28 +1,18 @@
 {
   "channel_id": "UCatosUXnN66EsQM2EfgPpcQ",
   "channel_title": "ああああ@    ランニング・読書・仕事で人生を変える、マラソンサブスリー目指す",
-  "updated_at_jst": "2026-12-16T09:51:31.507648+09:00",
+  "updated_at_jst": "2026-12-17T00:43:23.428501+09:00",
   "data_sources": {
     "daily_channel_analytics": "YouTube Analytics API",
     "video_metadata_and_statistics": "YouTube Data API"
   },
   "period": {
-    "start": "2026-10-17",
-    "end": "2026-12-15",
+    "start": "2026-10-18",
+    "end": "2026-12-16",
     "timezone": "Asia/Tokyo"
   },
-  "daily_data_count": 58,
+  "daily_data_count": 57,
   "daily_data": [
-    {
-      "day": "2026-10-17",
-      "views": 452,
-      "watch_minutes": 26.0,
-      "average_view_seconds": 13.0,
-      "subscribers_gained": 1,
-      "subscribers_lost": 0,
-      "likes": 0,
-      "comments": 0
-    },
     {
       "day": "2026-10-18",
       "views": 718,
@@ -597,14 +587,14 @@
   "comparison": {
     "comparison_available": false,
     "previous_3_days": [
-      "2026-12-10",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ],
     "recent_3_days": [
-      "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "daily_views_previous_3_days": null,
     "daily_views_last_3_days": null,
@@ -617,7 +607,7 @@
       "published_at": "2026-12-10T11:28:36Z",
       "duration_iso": "PT41S",
       "duration_seconds": 41,
-      "views": 1258,
+      "views": 1265,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=L2KsOsqoxz8"
@@ -628,7 +618,7 @@
       "published_at": "2026-12-12T02:19:13Z",
       "duration_iso": "PT20S",
       "duration_seconds": 20,
-      "views": 1162,
+      "views": 1164,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ix6_tajTjH4"
@@ -639,21 +629,10 @@
       "published_at": "2026-12-12T12:36:14Z",
       "duration_iso": "PT40S",
       "duration_seconds": 40,
-      "views": 1146,
+      "views": 1147,
       "likes": 4,
       "comments": 1,
       "url": "https://www.youtube.com/watch?v=nK3Sz-EEH64"
-    },
-    {
-      "video_id": "8hewkgfltRI",
-      "title": "2027 年夏公開！『ポケモン：ワイルドカード』で現実の日本横断バトル開始",
-      "published_at": "2026-12-09T18:55:26Z",
-      "duration_iso": "PT32S",
-      "duration_seconds": 32,
-      "views": 1141,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=8hewkgfltRI"
     },
     {
       "video_id": "qncYZ_FFuNA",
@@ -672,121 +651,9 @@
       "published_at": "2026-12-10T18:22:24Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 1124,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=U0t5XRPSCJ0"
-    },
-    {
-      "video_id": "Unm9g8_CWp4",
-      "title": "クラウドのキメ顔満載！ 2027 年 4 月 8 日発売の『ファイナルファンタジーVII リベレーション』公式画像が到着",
-      "published_at": "2026-12-11T07:17:06Z",
-      "duration_iso": "PT35S",
-      "duration_seconds": 35,
-      "views": 1099,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Unm9g8_CWp4"
-    },
-    {
-      "video_id": "eyGiUcLABu8",
-      "title": "ややこしい」 boosts は意外と簡単！モンスターハンターワイルズアセンダンスのオープンベータで試しました",
-      "published_at": "2026-12-14T05:06:08Z",
-      "duration_iso": "PT46S",
-      "duration_seconds": 46,
-      "views": 1094,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=eyGiUcLABu8"
-    },
-    {
-      "video_id": "_vl8oi7TSVA",
-      "title": "鬼滅の刃禰豆子スカジャン血鬼術爆血リバーシブル伊之助も 4 万 1800 円販売",
-      "published_at": "2026-12-10T20:49:16Z",
-      "duration_iso": "PT28S",
-      "duration_seconds": 28,
-      "views": 1077,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=_vl8oi7TSVA"
-    },
-    {
-      "video_id": "Fi9gpjUBzOw",
-      "title": "モンスターハンターワイルズアセンダンスのオープンベータで新モンスターアラケータを狩ろう！",
-      "published_at": "2026-12-13T10:29:56Z",
-      "duration_iso": "PT30S",
-      "duration_seconds": 30,
-      "views": 1071,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Fi9gpjUBzOw"
-    }
-  ],
-  "all_videos": [
-    {
-      "video_id": "L2KsOsqoxz8",
-      "title": "進撃の巨人 3 が Switch 2 で本日発売！MAPPA オープニングと立体機動アクションで物語を追体験できる",
-      "published_at": "2026-12-10T11:28:36Z",
-      "duration_iso": "PT41S",
-      "duration_seconds": 41,
-      "views": 1258,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=L2KsOsqoxz8"
-    },
-    {
-      "video_id": "ix6_tajTjH4",
-      "title": "ファミマ×マインクラフトコラボでクリーパーのライトに当たる！",
-      "published_at": "2026-12-12T02:19:13Z",
-      "duration_iso": "PT20S",
-      "duration_seconds": 20,
-      "views": 1162,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=ix6_tajTjH4"
-    },
-    {
-      "video_id": "nK3Sz-EEH64",
-      "title": "2027 年夏公開『映画クレヨンしんちゃん ちちんおプイプイ！魔法のアホーニューワールド』しんのすけが魔法使いに！？",
-      "published_at": "2026-12-12T12:36:14Z",
-      "duration_iso": "PT40S",
-      "duration_seconds": 40,
-      "views": 1146,
-      "likes": 4,
-      "comments": 1,
-      "url": "https://www.youtube.com/watch?v=nK3Sz-EEH64"
-    },
-    {
-      "video_id": "8hewkgfltRI",
-      "title": "2027 年夏公開！『ポケモン：ワイルドカード』で現実の日本横断バトル開始",
-      "published_at": "2026-12-09T18:55:26Z",
-      "duration_iso": "PT32S",
-      "duration_seconds": 32,
-      "views": 1141,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=8hewkgfltRI"
-    },
-    {
-      "video_id": "qncYZ_FFuNA",
-      "title": "モンハンワイルズアセンダンスベータテスト14 時から！引継ぎ特典と対象外 Switch2 注意",
-      "published_at": "2026-12-13T03:20:18Z",
-      "duration_iso": "PT31S",
-      "duration_seconds": 31,
       "views": 1127,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=qncYZ_FFuNA"
-    },
-    {
-      "video_id": "U0t5XRPSCJ0",
-      "title": "ため池からコナンセル画が出土した理由と青山剛昌との意外な関わり",
-      "published_at": "2026-12-10T18:22:24Z",
-      "duration_iso": "PT37S",
-      "duration_seconds": 37,
-      "views": 1124,
-      "likes": 0,
-      "comments": 0,
       "url": "https://www.youtube.com/watch?v=U0t5XRPSCJ0"
     },
     {
@@ -795,7 +662,7 @@
       "published_at": "2026-12-11T07:17:06Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 1099,
+      "views": 1096,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Unm9g8_CWp4"
@@ -839,7 +706,119 @@
       "published_at": "2026-12-14T19:08:36Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 1064,
+      "views": 1066,
+      "likes": 4,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=gDq6BD65v3A"
+    }
+  ],
+  "all_videos": [
+    {
+      "video_id": "L2KsOsqoxz8",
+      "title": "進撃の巨人 3 が Switch 2 で本日発売！MAPPA オープニングと立体機動アクションで物語を追体験できる",
+      "published_at": "2026-12-10T11:28:36Z",
+      "duration_iso": "PT41S",
+      "duration_seconds": 41,
+      "views": 1265,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=L2KsOsqoxz8"
+    },
+    {
+      "video_id": "ix6_tajTjH4",
+      "title": "ファミマ×マインクラフトコラボでクリーパーのライトに当たる！",
+      "published_at": "2026-12-12T02:19:13Z",
+      "duration_iso": "PT20S",
+      "duration_seconds": 20,
+      "views": 1164,
+      "likes": 4,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=ix6_tajTjH4"
+    },
+    {
+      "video_id": "nK3Sz-EEH64",
+      "title": "2027 年夏公開『映画クレヨンしんちゃん ちちんおプイプイ！魔法のアホーニューワールド』しんのすけが魔法使いに！？",
+      "published_at": "2026-12-12T12:36:14Z",
+      "duration_iso": "PT40S",
+      "duration_seconds": 40,
+      "views": 1147,
+      "likes": 4,
+      "comments": 1,
+      "url": "https://www.youtube.com/watch?v=nK3Sz-EEH64"
+    },
+    {
+      "video_id": "qncYZ_FFuNA",
+      "title": "モンハンワイルズアセンダンスベータテスト14 時から！引継ぎ特典と対象外 Switch2 注意",
+      "published_at": "2026-12-13T03:20:18Z",
+      "duration_iso": "PT31S",
+      "duration_seconds": 31,
+      "views": 1127,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=qncYZ_FFuNA"
+    },
+    {
+      "video_id": "U0t5XRPSCJ0",
+      "title": "ため池からコナンセル画が出土した理由と青山剛昌との意外な関わり",
+      "published_at": "2026-12-10T18:22:24Z",
+      "duration_iso": "PT37S",
+      "duration_seconds": 37,
+      "views": 1127,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=U0t5XRPSCJ0"
+    },
+    {
+      "video_id": "Unm9g8_CWp4",
+      "title": "クラウドのキメ顔満載！ 2027 年 4 月 8 日発売の『ファイナルファンタジーVII リベレーション』公式画像が到着",
+      "published_at": "2026-12-11T07:17:06Z",
+      "duration_iso": "PT35S",
+      "duration_seconds": 35,
+      "views": 1096,
+      "likes": 3,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=Unm9g8_CWp4"
+    },
+    {
+      "video_id": "eyGiUcLABu8",
+      "title": "ややこしい」 boosts は意外と簡単！モンスターハンターワイルズアセンダンスのオープンベータで試しました",
+      "published_at": "2026-12-14T05:06:08Z",
+      "duration_iso": "PT46S",
+      "duration_seconds": 46,
+      "views": 1094,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=eyGiUcLABu8"
+    },
+    {
+      "video_id": "_vl8oi7TSVA",
+      "title": "鬼滅の刃禰豆子スカジャン血鬼術爆血リバーシブル伊之助も 4 万 1800 円販売",
+      "published_at": "2026-12-10T20:49:16Z",
+      "duration_iso": "PT28S",
+      "duration_seconds": 28,
+      "views": 1077,
+      "likes": 3,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=_vl8oi7TSVA"
+    },
+    {
+      "video_id": "Fi9gpjUBzOw",
+      "title": "モンスターハンターワイルズアセンダンスのオープンベータで新モンスターアラケータを狩ろう！",
+      "published_at": "2026-12-13T10:29:56Z",
+      "duration_iso": "PT30S",
+      "duration_seconds": 30,
+      "views": 1071,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=Fi9gpjUBzOw"
+    },
+    {
+      "video_id": "gDq6BD65v3A",
+      "title": "ボンボンドロップシール×ドラクエ、1 月 25 日からスライムぷっくりシール登場！",
+      "published_at": "2026-12-14T19:08:36Z",
+      "duration_iso": "PT27S",
+      "duration_seconds": 27,
+      "views": 1066,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=gDq6BD65v3A"
@@ -850,10 +829,21 @@
       "published_at": "2026-12-10T13:43:40Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 1056,
+      "views": 1057,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ICAMUxXwRfg"
+    },
+    {
+      "video_id": "IgOCEDXVaBk",
+      "title": "ドラクエ×伝統工芸品！スライム江戸木目人形が 3 万 8500 円で先行販売されます",
+      "published_at": "2026-12-10T01:43:07Z",
+      "duration_iso": "PT36S",
+      "duration_seconds": 36,
+      "views": 1056,
+      "likes": 2,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=IgOCEDXVaBk"
     },
     {
       "video_id": "WNbk6ZCvyms",
@@ -867,23 +857,12 @@
       "url": "https://www.youtube.com/watch?v=WNbk6ZCvyms"
     },
     {
-      "video_id": "IgOCEDXVaBk",
-      "title": "ドラクエ×伝統工芸品！スライム江戸木目人形が 3 万 8500 円で先行販売されます",
-      "published_at": "2026-12-10T01:43:07Z",
-      "duration_iso": "PT36S",
-      "duration_seconds": 36,
-      "views": 1038,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=IgOCEDXVaBk"
-    },
-    {
       "video_id": "0s6LnmhP5k0",
       "title": "清水依与吏が願う『のび太の蒸気時間車』主題歌で未来を変えるはずみとは",
       "published_at": "2026-12-10T00:09:03Z",
       "duration_iso": "PT47S",
       "duration_seconds": 47,
-      "views": 1032,
+      "views": 1033,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=0s6LnmhP5k0"
@@ -916,7 +895,7 @@
       "published_at": "2026-12-12T04:19:52Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 1026,
+      "views": 1024,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=qChC7zi2JIU"
@@ -927,7 +906,7 @@
       "published_at": "2026-12-13T20:02:15Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 1019,
+      "views": 1022,
       "likes": 6,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=dMM3JmnQgbw"
@@ -949,21 +928,10 @@
       "published_at": "2026-12-15T16:52:58Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 1013,
+      "views": 1017,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ncxfdx5uYVU"
-    },
-    {
-      "video_id": "pPNSemAdkIw",
-      "title": "呪術廻戦コラボ時計で選べるキャラクターと実用機能は？",
-      "published_at": "2026-12-09T16:49:37Z",
-      "duration_iso": "PT39S",
-      "duration_seconds": 39,
-      "views": 1012,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=pPNSemAdkIw"
     },
     {
       "video_id": "p7DsCDPYbA0",
@@ -971,7 +939,7 @@
       "published_at": "2026-12-13T17:36:12Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 1011,
+      "views": 1014,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=p7DsCDPYbA0"
@@ -986,17 +954,6 @@
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=5ysPamP_caA"
-    },
-    {
-      "video_id": "BJr9jRBQJNI",
-      "title": "アトラクション「名探偵コナン×ストーリー・ライド」では、新人刑事となったゲストが追跡車両に",
-      "published_at": "2026-12-09T12:46:57Z",
-      "duration_iso": "PT35S",
-      "duration_seconds": 35,
-      "views": 1001,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=BJr9jRBQJNI"
     },
     {
       "video_id": "pMib78VO0Ks",
@@ -1026,7 +983,7 @@
       "published_at": "2026-12-15T06:29:32Z",
       "duration_iso": "PT39S",
       "duration_seconds": 39,
-      "views": 973,
+      "views": 980,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=0DOa_wpViyo"
@@ -1037,7 +994,7 @@
       "published_at": "2026-12-15T11:35:17Z",
       "duration_iso": "PT34S",
       "duration_seconds": 34,
-      "views": 948,
+      "views": 954,
       "likes": 5,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=0uX_EL8w9uE"
@@ -1059,7 +1016,7 @@
       "published_at": "2026-12-15T11:56:53Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 783,
+      "views": 834,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=74ig4BpsnDI"
@@ -1070,10 +1027,21 @@
       "published_at": "2026-12-15T07:07:50Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 722,
+      "views": 825,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=oGa01jYuQBw"
+    },
+    {
+      "video_id": "aOsAC0dxo04",
+      "title": "12 月 26 日発売「プラコミック」ドラえもん、ランナーに名場面ずらり！",
+      "published_at": "2026-12-16T10:30:39Z",
+      "duration_iso": "PT33S",
+      "duration_seconds": 33,
+      "views": 699,
+      "likes": 3,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=aOsAC0dxo04"
     },
     {
       "video_id": "SctzN3VozQg",
@@ -1092,7 +1060,7 @@
       "published_at": "2026-12-14T22:11:58Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 432,
+      "views": 463,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ufSKC9wt00E"
@@ -1103,7 +1071,7 @@
       "published_at": "2026-12-15T20:32:47Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 344,
+      "views": 351,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=c2Xx375HROY"
@@ -1125,7 +1093,7 @@
       "published_at": "2026-12-12T18:09:43Z",
       "duration_iso": "PT29S",
       "duration_seconds": 29,
-      "views": 299,
+      "views": 300,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=axbpI00j1LM"
@@ -1136,8 +1104,8 @@
       "published_at": "2026-12-15T23:13:19Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 198,
-      "likes": 1,
+      "views": 296,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=MRESQRKGJGU"
     },
@@ -1158,10 +1126,21 @@
       "published_at": "2026-12-14T10:55:19Z",
       "duration_iso": "PT24S",
       "duration_seconds": 24,
-      "views": 169,
+      "views": 171,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=tHAMAAG3ZHA"
+    },
+    {
+      "video_id": "1OZ5GagpuSA",
+      "title": "ファミマ初！マインクラフトキャンペーンでアクリルオーナメントとスタンプグッズが当たる詳細",
+      "published_at": "2026-12-15T08:40:32Z",
+      "duration_iso": "PT28S",
+      "duration_seconds": 28,
+      "views": 159,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=1OZ5GagpuSA"
     },
     {
       "video_id": "IpwEcu8IOWU",
@@ -1169,7 +1148,7 @@
       "published_at": "2026-12-15T09:45:24Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 144,
+      "views": 151,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=IpwEcu8IOWU"
@@ -1186,15 +1165,15 @@
       "url": "https://www.youtube.com/watch?v=RRqMl9aA_Y8"
     },
     {
-      "video_id": "1OZ5GagpuSA",
-      "title": "ファミマ初！マインクラフトキャンペーンでアクリルオーナメントとスタンプグッズが当たる詳細",
-      "published_at": "2026-12-15T08:40:32Z",
-      "duration_iso": "PT28S",
-      "duration_seconds": 28,
-      "views": 59,
-      "likes": 1,
+      "video_id": "xDAUM5ArfYI",
+      "title": "鬼殺隊 4 人で鬼 1 人、ガンホー新作モバイル 2027 春変速 PVP",
+      "published_at": "2026-12-16T04:22:37Z",
+      "duration_iso": "PT25S",
+      "duration_seconds": 25,
+      "views": 82,
+      "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=1OZ5GagpuSA"
+      "url": "https://www.youtube.com/watch?v=xDAUM5ArfYI"
     },
     {
       "video_id": "B1zlM-l9BpA",
@@ -1228,6 +1207,17 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=DaOZCLOlPpU"
+    },
+    {
+      "video_id": "thA5kXhhZRM",
+      "title": "朝食を食べることにはどんな意味がある？",
+      "published_at": "2026-12-16T09:29:48Z",
+      "duration_iso": "PT3M54S",
+      "duration_seconds": 234,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=thA5kXhhZRM"
     },
     {
       "video_id": "RzF0Z_hprc8",
