@@ -5708,7 +5708,11 @@ jobs:
 
           # ③ テーマ固有の画像が見つからない場合は、
           # 汎用写真を採用せず、後段のオリジナル背景に切り替える
-          if category not in ("雑学", "ダジャレ"):
+          if category not in (
+              "雑学",
+              "ダジャレ",
+              "エンタメ・ゲーム"
+          ):
                keywords.extend(
                    CATEGORY_KEYWORDS.get(
                        category,
@@ -5829,7 +5833,6 @@ jobs:
                   print("AI HORDE RESPONSE:", ai_response.text[:1000])
 
               ai_response.raise_for_status()
-              ai_response.raise_for_status()
               ai_job_id = ai_response.json().get("id")
 
               if not ai_job_id:
@@ -5850,15 +5853,27 @@ jobs:
                   check_response.raise_for_status()
                   check_data = check_response.json()
 
+                  if attempt % 15 == 0:
+                      print(
+                          "AI HORDE PROGRESS:",
+                          "attempt=", attempt + 1,
+                          "waiting=", check_data.get("waiting"),
+                          "processing=", check_data.get("processing"),
+                          "finished=", check_data.get("finished"),
+                          "queue_position=", check_data.get("queue_position"),
+                          "wait_time=", check_data.get("wait_time")
+                      )
+
                   if check_data.get("faulted"):
-                      raise RuntimeError("AI Horde generation faulted")
+                      raise RuntimeError(
+                          "AI Horde generation faulted"
+                      )
 
                   if int(check_data.get("finished", 0)) >= 1:
                       ai_finished = True
                       break
 
                   time.sleep(2)
-
               if not ai_finished:
                   raise TimeoutError("AI image generation timed out")
 
