@@ -7856,110 +7856,77 @@ jobs:
           # タイトル生成用の指示文や、架空のニュース出典は掲載しない
 
           # 動画の内容に合わせてハッシュタグを自動選択
-          hashtag_rules = {
-              "人間関係・心理": [
-                  "#人間関係",
-                  "#心理学",
-                  "#コミュニケーション",
-                  "#考え方"
-              ],
-              "お金・仕事の現実": [
-                  "#お金の勉強",
-                  "#貯金",
-                  "#働き方",
-                  "#仕事論"
-              ],
-              "習慣・自己啓発": [
-                  "#習慣化",
-                  "#自己成長",
-                  "#考え方",
-                  "#行動力"
-              ],
-              "健康・ランニング": [
-                  "#ランニング",
-                  "#マラソン",
-                  "#健康習慣",
-                  "#ランニング初心者"
-              ],
-              "意外な事実・雑学": [
-                  "#雑学",
-                  "#豆知識",
-                  "#意外な事実",
-                  "#解説"
-              ],
-              "雑学": [
-                  "#雑学",
-                  "#豆知識",
-                  "#意外な事実",
-                  "#解説"
-              ],
-              "エンタメ・ゲーム": [
-                  "#ゲーム",
-                  "#アニメ",
-                  "#エンタメ",
-                  "#キャラクター"
-              ],
-              "ニュース・時事問題": [
-                  "#日本ニュース",
-                  "#時事問題",
-                  "#社会保障",
-                  "#ニュース解説"
-              ],
-              "ニュース・社会問題": [
-                  "#日本ニュース",
-                  "#時事問題",
-                  "#社会問題",
-                  "#ニュース解説"
-              ]
-          }
-
-          # ジャンルに応じた基本タグを取得
-          hashtags = hashtag_rules.get(
-              category,
-              ["#日本", "#解説"]
-          )
-
-          # 動画タイトル・台本から内容に合うタグを追加
           content = (title + " " + script).lower()
 
-          keyword_rules = {
-              "貯金": "#貯金",
-              "節約": "#節約",
-              "資産形成": "#資産形成",
-              "株式": "#株式投資",
-              "投資信託": "#投資信託",
-              "新NISA": "#新NISA",
-              "nisa": "#新NISA",
-              "老後": "#老後資金",
-              "給料": "#給料",
-              "賃金": "#賃金",
-              "物価": "#物価高",
-              "転職": "#転職",
-              "仕事": "#仕事",
-              "会社": "#会社員",
-              "習慣": "#習慣化",
-              "努力": "#努力",
-              "集中力": "#集中力",
-              "睡眠": "#睡眠",
-              "健康": "#健康",
-              "ランニング": "#ランニング",
-              "マラソン": "#マラソン",
-              "介護": "#介護",
-              "高齢者": "#高齢者介護",
-              "岡山": "#岡山",
-              "熊野市": "#熊野市",
-              "人生": "#人生論",
-              "名言": "#名言"
-          }
+          # 作品名・シリーズ名の検出辞書
+          entity_keywords = [
+              "ポケモン",
+              "minecraft",
+              "マインクラフト",
+              "ドラえもん",
+              "名探偵コナン",
+              "ワンピース",
+              "鬼滅の刃",
+              "スーパーマリオ",
+              "usj",
+              "naruto",
+              "ナルト",
+              "ドラゴンクエスト",
+              "ドラクエ",
+              "スプラトゥーン",
+              "ゼルダの伝説",
+              "星のカービィ",
+              "ちいかわ",
+              "クレヨンしんちゃん",
+              "アンパンマン",
+              "呪術廻戦",
+              "ハイキュー",
+              "進撃の巨人",
+              "名探偵コナン",
+              "ファイナルファンタジー",
+              "モンスターハンター",
+              "どうぶつの森"
+          ]
 
-          for keyword, tag in keyword_rules.items():
+          # 作品名・シリーズ名を優先
+          hashtags = []
+
+          for keyword in entity_keywords:
               if keyword.lower() in content:
-                  hashtags.append(tag)
+                  tag = "#" + keyword.replace(" ", "")
+                  if tag not in hashtags:
+                      hashtags.append(tag)
 
-          # 重複を削除し、最大8個に制限
-          hashtags = list(dict.fromkeys(hashtags))[:8]
+          # ジャンル別の補助タグ
+          if any(word in content for word in [
+              "アニメ", "漫画", "マンガ", "キャラクター",
+              "鬼滅", "ワンピース", "ドラえもん",
+              "コナン", "ナルト"
+          ]):
+              hashtags.append("#アニメ雑学")
 
-          # YouTube説明文を作成
+          elif any(word in content for word in [
+              "ゲーム", "ポケモン", "マリオ",
+              "minecraft", "マインクラフト",
+              "任天堂", "ドラクエ"
+          ]):
+              hashtags.append("#ゲーム雑学")
+
+          elif any(word in content for word in [
+              "犬", "猫", "ネコ", "イヌ", "動物",
+              "生き物", "昆虫", "鳥", "魚"
+          ]):
+              hashtags.append("#動物雑学")
+
+          else:
+              hashtags.append("#雑学")
+
+          hashtags.append("#豆知識")
+
+          # 重複を削除して最大4個に制限
+          hashtags = list(dict.fromkeys(hashtags))[:4]
+
+          # 説明文を作成
           description = (
               script[:4000].strip()
               + "\n\n"
@@ -8063,19 +8030,43 @@ jobs:
           ]):
               video_tags = tag_rules["歴史"]
 
-          # タイトルや台本に含まれる固有名詞を追加候補にする
-          specific_keywords = [
-              "ポケモン", "マインクラフト", "Minecraft",
-              "ドラえもん", "名探偵コナン", "ワンピース",
-              "鬼滅の刃", "スーパーマリオ", "USJ"
-          ]
-
-          for keyword in specific_keywords:
+          # タイトル・台本に含まれる作品名を動画タグに追加
+          for keyword in entity_keywords:
               if keyword.lower() in content:
                   video_tags.append(keyword)
 
-          # 重複を除去し、タグ数を制限
-          video_tags = list(dict.fromkeys(video_tags))[:10]
+          # 内容に合わせた追加タグ
+          if any(word in content for word in [
+              "アニメ", "漫画", "マンガ", "キャラクター"
+          ]):
+              video_tags.extend([
+                  "アニメ雑学",
+                  "アニメ豆知識",
+                  "キャラクター雑学"
+              ])
+
+          elif any(word in content for word in [
+              "ゲーム", "ポケモン", "マリオ",
+              "minecraft", "マインクラフト"
+          ]):
+              video_tags.extend([
+                  "ゲーム雑学",
+                  "ゲーム豆知識"
+              ])
+
+          elif any(word in content for word in [
+              "犬", "猫", "ネコ", "イヌ",
+              "動物", "生き物", "昆虫"
+          ]):
+              video_tags.extend([
+                  "動物雑学",
+                  "生き物の豆知識"
+              ])
+
+          # 重複を削除し、最大15個に制限
+          video_tags = list(dict.fromkeys(video_tags))[:15]
+
+          print("VIDEO TAGS:", video_tags)
 
           body = {
               "snippet": {
