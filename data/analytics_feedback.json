@@ -1,28 +1,18 @@
 {
   "channel_id": "UCatosUXnN66EsQM2EfgPpcQ",
   "channel_title": "ああああ@    ランニング・読書・仕事で人生を変える、マラソンサブスリー目指す",
-  "updated_at_jst": "2026-12-22T21:20:15.776853+09:00",
+  "updated_at_jst": "2026-12-23T20:56:19.985086+09:00",
   "data_sources": {
     "daily_channel_analytics": "YouTube Analytics API",
     "video_metadata_and_statistics": "YouTube Data API"
   },
   "period": {
-    "start": "2026-10-23",
-    "end": "2026-12-21",
+    "start": "2026-10-24",
+    "end": "2026-12-22",
     "timezone": "Asia/Tokyo"
   },
   "daily_data_count": 58,
   "daily_data": [
-    {
-      "day": "2026-10-23",
-      "views": 2821,
-      "watch_minutes": 298.0,
-      "average_view_seconds": 17.0,
-      "subscribers_gained": 0,
-      "subscribers_lost": 0,
-      "likes": 10,
-      "comments": 2
-    },
     {
       "day": "2026-10-24",
       "views": 2873,
@@ -575,8 +565,8 @@
     },
     {
       "day": "2026-12-18",
-      "views": 4881,
-      "watch_minutes": 370.0,
+      "views": 4817,
+      "watch_minutes": 368.0,
       "average_view_seconds": 12.0,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
@@ -592,19 +582,29 @@
       "subscribers_lost": 1,
       "likes": 16,
       "comments": 0
+    },
+    {
+      "day": "2026-12-20",
+      "views": 3629,
+      "watch_minutes": 345.0,
+      "average_view_seconds": 18.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "likes": 5,
+      "comments": 0
     }
   ],
   "comparison": {
     "comparison_available": false,
     "previous_3_days": [
-      "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "recent_3_days": [
-      "2026-12-19",
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "daily_views_previous_3_days": null,
     "daily_views_last_3_days": null,
@@ -628,7 +628,7 @@
       "published_at": "2026-12-16T16:10:44Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 1078,
+      "views": 1100,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=2sIxN118Xo4"
@@ -639,10 +639,21 @@
       "published_at": "2026-12-17T07:16:10Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 1063,
+      "views": 1065,
       "likes": 5,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=dJNdl5GS_ks"
+    },
+    {
+      "video_id": "Ntaxg9FZxWU",
+      "title": "マインクラフト PC 版が年 1 レベルの希少セールで 3547 円、新作ダンジョンズ 2 もお安い",
+      "published_at": "2026-12-18T11:14:39Z",
+      "duration_iso": "PT47S",
+      "duration_seconds": 47,
+      "views": 1058,
+      "likes": 4,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=Ntaxg9FZxWU"
     },
     {
       "video_id": "ErxM1I-8CbM",
@@ -650,7 +661,7 @@
       "published_at": "2026-12-17T17:33:01Z",
       "duration_iso": "PT24S",
       "duration_seconds": 24,
-      "views": 1058,
+      "views": 1057,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ErxM1I-8CbM"
@@ -667,34 +678,12 @@
       "url": "https://www.youtube.com/watch?v=aOsAC0dxo04"
     },
     {
-      "video_id": "Ntaxg9FZxWU",
-      "title": "マインクラフト PC 版が年 1 レベルの希少セールで 3547 円、新作ダンジョンズ 2 もお安い",
-      "published_at": "2026-12-18T11:14:39Z",
-      "duration_iso": "PT47S",
-      "duration_seconds": 47,
-      "views": 1055,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Ntaxg9FZxWU"
-    },
-    {
-      "video_id": "74ig4BpsnDI",
-      "title": "12月15日展開 エルバフ編衣装ルフィがプライズフィギュアに！激闘躍動感",
-      "published_at": "2026-12-15T11:56:53Z",
-      "duration_iso": "PT30S",
-      "duration_seconds": 30,
-      "views": 1054,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=74ig4BpsnDI"
-    },
-    {
       "video_id": "rgmjndHGvjQ",
       "title": "岸本氏、12 年ぶり『NARUTO』新作連載で「火影になる前の覚悟」を半年で語ろうと力描き",
       "published_at": "2026-12-19T09:23:03Z",
       "duration_iso": "PT32S",
       "duration_seconds": 32,
-      "views": 1051,
+      "views": 1052,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=rgmjndHGvjQ"
@@ -705,7 +694,7 @@
       "published_at": "2026-12-19T06:23:24Z",
       "duration_iso": "PT31S",
       "duration_seconds": 31,
-      "views": 1049,
+      "views": 1048,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=IWvNMPwvvcs"
@@ -716,10 +705,21 @@
       "published_at": "2026-12-18T18:46:02Z",
       "duration_iso": "PT36S",
       "duration_seconds": 36,
-      "views": 1043,
+      "views": 1044,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
+    },
+    {
+      "video_id": "v-FLPoW5PUQ",
+      "title": "クレヨンしんちゃん」ヘンダーランドの 8 点セットが 12/19 アベイル！映画ポスタークッション付き",
+      "published_at": "2026-12-16T19:26:20Z",
+      "duration_iso": "PT28S",
+      "duration_seconds": 28,
+      "views": 1041,
+      "likes": 3,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=v-FLPoW5PUQ"
     }
   ],
   "all_videos": [
@@ -740,7 +740,7 @@
       "published_at": "2026-12-16T16:10:44Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 1078,
+      "views": 1100,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=2sIxN118Xo4"
@@ -751,10 +751,21 @@
       "published_at": "2026-12-17T07:16:10Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 1063,
+      "views": 1065,
       "likes": 5,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=dJNdl5GS_ks"
+    },
+    {
+      "video_id": "Ntaxg9FZxWU",
+      "title": "マインクラフト PC 版が年 1 レベルの希少セールで 3547 円、新作ダンジョンズ 2 もお安い",
+      "published_at": "2026-12-18T11:14:39Z",
+      "duration_iso": "PT47S",
+      "duration_seconds": 47,
+      "views": 1058,
+      "likes": 4,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=Ntaxg9FZxWU"
     },
     {
       "video_id": "ErxM1I-8CbM",
@@ -762,7 +773,7 @@
       "published_at": "2026-12-17T17:33:01Z",
       "duration_iso": "PT24S",
       "duration_seconds": 24,
-      "views": 1058,
+      "views": 1057,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ErxM1I-8CbM"
@@ -779,34 +790,12 @@
       "url": "https://www.youtube.com/watch?v=aOsAC0dxo04"
     },
     {
-      "video_id": "Ntaxg9FZxWU",
-      "title": "マインクラフト PC 版が年 1 レベルの希少セールで 3547 円、新作ダンジョンズ 2 もお安い",
-      "published_at": "2026-12-18T11:14:39Z",
-      "duration_iso": "PT47S",
-      "duration_seconds": 47,
-      "views": 1055,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Ntaxg9FZxWU"
-    },
-    {
-      "video_id": "74ig4BpsnDI",
-      "title": "12月15日展開 エルバフ編衣装ルフィがプライズフィギュアに！激闘躍動感",
-      "published_at": "2026-12-15T11:56:53Z",
-      "duration_iso": "PT30S",
-      "duration_seconds": 30,
-      "views": 1054,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=74ig4BpsnDI"
-    },
-    {
       "video_id": "rgmjndHGvjQ",
       "title": "岸本氏、12 年ぶり『NARUTO』新作連載で「火影になる前の覚悟」を半年で語ろうと力描き",
       "published_at": "2026-12-19T09:23:03Z",
       "duration_iso": "PT32S",
       "duration_seconds": 32,
-      "views": 1051,
+      "views": 1052,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=rgmjndHGvjQ"
@@ -817,7 +806,7 @@
       "published_at": "2026-12-19T06:23:24Z",
       "duration_iso": "PT31S",
       "duration_seconds": 31,
-      "views": 1049,
+      "views": 1048,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=IWvNMPwvvcs"
@@ -828,7 +817,7 @@
       "published_at": "2026-12-18T18:46:02Z",
       "duration_iso": "PT36S",
       "duration_seconds": 36,
-      "views": 1043,
+      "views": 1044,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
@@ -839,21 +828,10 @@
       "published_at": "2026-12-16T19:26:20Z",
       "duration_iso": "PT28S",
       "duration_seconds": 28,
-      "views": 1040,
+      "views": 1041,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=v-FLPoW5PUQ"
-    },
-    {
-      "video_id": "0uX_EL8w9uE",
-      "title": "舞台『呪術廻戦』渋谷事変後編、宿儺の脅威で壮絶な大死闘が決定",
-      "published_at": "2026-12-15T11:35:17Z",
-      "duration_iso": "PT34S",
-      "duration_seconds": 34,
-      "views": 1026,
-      "likes": 5,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=0uX_EL8w9uE"
     },
     {
       "video_id": "mKuwDvsrvqM",
@@ -861,21 +839,10 @@
       "published_at": "2026-12-20T02:07:55Z",
       "duration_iso": "PT32S",
       "duration_seconds": 32,
-      "views": 1020,
+      "views": 1018,
       "likes": 6,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=mKuwDvsrvqM"
-    },
-    {
-      "video_id": "ncxfdx5uYVU",
-      "title": "進撃の巨人×ニジゲンノモリコラボ、自宅謎解きキット販売延長！ハンジ・ゾエからミッションが届く",
-      "published_at": "2026-12-15T16:52:58Z",
-      "duration_iso": "PT33S",
-      "duration_seconds": 33,
-      "views": 1009,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=ncxfdx5uYVU"
     },
     {
       "video_id": "PV1qqisGvsE",
@@ -883,7 +850,7 @@
       "published_at": "2026-12-17T11:49:39Z",
       "duration_iso": "PT38S",
       "duration_seconds": 38,
-      "views": 1007,
+      "views": 1008,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=PV1qqisGvsE"
@@ -894,7 +861,7 @@
       "published_at": "2026-12-20T09:26:02Z",
       "duration_iso": "PT34S",
       "duration_seconds": 34,
-      "views": 1000,
+      "views": 999,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=LcVoa7p0dJQ"
@@ -916,21 +883,10 @@
       "published_at": "2026-12-20T16:21:10Z",
       "duration_iso": "PT39S",
       "duration_seconds": 39,
-      "views": 969,
+      "views": 967,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=0owHfgbWeP4"
-    },
-    {
-      "video_id": "oGa01jYuQBw",
-      "title": "ファミマ限定「DQM4×NOPE」コラボボトルキャップが本日 12 月 15 日登場！",
-      "published_at": "2026-12-15T07:07:50Z",
-      "duration_iso": "PT25S",
-      "duration_seconds": 25,
-      "views": 890,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=oGa01jYuQBw"
     },
     {
       "video_id": "Q9WugoWYkok",
@@ -949,7 +905,7 @@
       "published_at": "2026-12-21T20:27:21Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 785,
+      "views": 786,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=8TbCV_lM0eo"
@@ -982,10 +938,21 @@
       "published_at": "2026-12-18T15:55:32Z",
       "duration_iso": "PT12S",
       "duration_seconds": 12,
-      "views": 547,
+      "views": 568,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=E1JJ-w-xx60"
+    },
+    {
+      "video_id": "4HNNQIEG9uc",
+      "title": "モンスターハンター尻尾チャームコレクション、2027 年 5 月発売！リオレウスなど全 8 種の食玩",
+      "published_at": "2026-12-21T02:14:48Z",
+      "duration_iso": "PT33S",
+      "duration_seconds": 33,
+      "views": 563,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=4HNNQIEG9uc"
     },
     {
       "video_id": "42Ony6IK6Bo",
@@ -993,7 +960,7 @@
       "published_at": "2026-12-20T15:14:57Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 476,
+      "views": 506,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=42Ony6IK6Bo"
@@ -1004,21 +971,10 @@
       "published_at": "2026-12-21T22:11:44Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 450,
+      "views": 457,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=S_ZJr_w7n6k"
-    },
-    {
-      "video_id": "4HNNQIEG9uc",
-      "title": "モンスターハンター尻尾チャームコレクション、2027 年 5 月発売！リオレウスなど全 8 種の食玩",
-      "published_at": "2026-12-21T02:14:48Z",
-      "duration_iso": "PT33S",
-      "duration_seconds": 33,
-      "views": 433,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=4HNNQIEG9uc"
     },
     {
       "video_id": "c2Xx375HROY",
@@ -1054,6 +1010,17 @@
       "url": "https://www.youtube.com/watch?v=hxLIyzmGo8E"
     },
     {
+      "video_id": "0K58SGX11FE",
+      "title": "ONE PIECE 連載30周年「週刊少年ジャンプ」12月21日特大号、サンジ・ナミ背表紙と尾田っち新情報に注目！",
+      "published_at": "2026-12-23T03:22:03Z",
+      "duration_iso": "PT23S",
+      "duration_seconds": 23,
+      "views": 268,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=0K58SGX11FE"
+    },
+    {
       "video_id": "pJaTfxC7qtk",
       "title": "呪術廻戦』第3期コラボ時計全7種、ソラーで日本製2万8600円！",
       "published_at": "2026-12-18T17:00:13Z",
@@ -1070,10 +1037,21 @@
       "published_at": "2026-12-19T15:06:20Z",
       "duration_iso": "PT16S",
       "duration_seconds": 16,
-      "views": 255,
+      "views": 262,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=RT59pYy_1IY"
+    },
+    {
+      "video_id": "X788ZTKK36I",
+      "title": "進撃の巨人３』Steam版更新！コントローラー認識不能など不具合修正で快適に戦える",
+      "published_at": "2026-12-22T16:46:30Z",
+      "duration_iso": "PT25S",
+      "duration_seconds": 25,
+      "views": 255,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=X788ZTKK36I"
     },
     {
       "video_id": "GjORLwHoUP0",
@@ -1081,43 +1059,32 @@
       "published_at": "2026-12-21T07:20:18Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 249,
+      "views": 250,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=GjORLwHoUP0"
     },
     {
-      "video_id": "1OZ5GagpuSA",
-      "title": "ファミマ初！マインクラフトキャンペーンでアクリルオーナメントとスタンプグッズが当たる詳細",
-      "published_at": "2026-12-15T08:40:32Z",
-      "duration_iso": "PT28S",
-      "duration_seconds": 28,
-      "views": 241,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=1OZ5GagpuSA"
-    },
-    {
-      "video_id": "IpwEcu8IOWU",
-      "title": "藤子・F・不二雄直筆原画初展示、2027 年 7 月六本木で開催のドラえもん展",
-      "published_at": "2026-12-15T09:45:24Z",
-      "duration_iso": "PT30S",
-      "duration_seconds": 30,
-      "views": 229,
+      "video_id": "OVAA0SIC05U",
+      "title": "ドラゴンボールチェンジアーツ、ホイポイカプセルからブルマのバイクが変形する！12 月 26 日発売",
+      "published_at": "2026-12-23T07:10:51Z",
+      "duration_iso": "PT37S",
+      "duration_seconds": 37,
+      "views": 248,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=IpwEcu8IOWU"
+      "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
     },
     {
-      "video_id": "Ta2hI6NbXSw",
-      "title": "2026年アニメ再生数1位はコナンだが、コメント数1位は意外な「美味しんぼ」です",
-      "published_at": "2026-12-21T10:48:23Z",
-      "duration_iso": "PT23S",
-      "duration_seconds": 23,
-      "views": 222,
+      "video_id": "bLFwqJpKL8I",
+      "title": "進撃の巨人実写映画、監督バヨナとマシ・オカが名を連ねる",
+      "published_at": "2026-12-22T10:12:18Z",
+      "duration_iso": "PT44S",
+      "duration_seconds": 44,
+      "views": 225,
       "likes": 1,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Ta2hI6NbXSw"
+      "url": "https://www.youtube.com/watch?v=bLFwqJpKL8I"
     },
     {
       "video_id": "xGONmIGwKvQ",
@@ -1129,6 +1096,17 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=xGONmIGwKvQ"
+    },
+    {
+      "video_id": "Ta2hI6NbXSw",
+      "title": "2026年アニメ再生数1位はコナンだが、コメント数1位は意外な「美味しんぼ」です",
+      "published_at": "2026-12-21T10:48:23Z",
+      "duration_iso": "PT23S",
+      "duration_seconds": 23,
+      "views": 218,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=Ta2hI6NbXSw"
     },
     {
       "video_id": "tW0v5W1d_Bk",
@@ -1169,10 +1147,21 @@
       "published_at": "2026-12-21T18:49:52Z",
       "duration_iso": "PT18S",
       "duration_seconds": 18,
-      "views": 154,
+      "views": 158,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=yYZS5ESveC8"
+    },
+    {
+      "video_id": "3IHbAf6iGAU",
+      "title": "全国から 700 作品が集まる第 8 回マイクラカップファイナリスト 28 チームが決定！",
+      "published_at": "2026-12-22T12:41:36Z",
+      "duration_iso": "PT36S",
+      "duration_seconds": 36,
+      "views": 130,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=3IHbAf6iGAU"
     },
     {
       "video_id": "9wCe9uBK-Q0",
@@ -1180,21 +1169,10 @@
       "published_at": "2026-12-20T10:52:37Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 108,
+      "views": 111,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=9wCe9uBK-Q0"
-    },
-    {
-      "video_id": "RRqMl9aA_Y8",
-      "title": "クレヨンしんちゃん公式チャンネルが ABEMA に期間限定開設！映画 33 作品＆アニメ 93 話無料放映",
-      "published_at": "2026-12-15T10:47:26Z",
-      "duration_iso": "PT34S",
-      "duration_seconds": 34,
-      "views": 100,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=RRqMl9aA_Y8"
     },
     {
       "video_id": "xDAUM5ArfYI",
@@ -1208,6 +1186,17 @@
       "url": "https://www.youtube.com/watch?v=xDAUM5ArfYI"
     },
     {
+      "video_id": "vpGMQUuVGNA",
+      "title": "「柴田産業 presents クリスマスマーケット in 光の街・博多」では、博多会場限定",
+      "published_at": "2026-12-22T20:29:41Z",
+      "duration_iso": "PT26S",
+      "duration_seconds": 26,
+      "views": 80,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=vpGMQUuVGNA"
+    },
+    {
       "video_id": "q7n0XxWL0DI",
       "title": "星のカービィ×BREEZE キッズ服全 12 点、元旦発売！",
       "published_at": "2026-12-22T07:49:17Z",
@@ -1217,6 +1206,17 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=q7n0XxWL0DI"
+    },
+    {
+      "video_id": "w32E04srNZY",
+      "title": "鬼滅の刃とクラフトホリックコラボ、パジャマ姿でうさぎを抱く煉獄杏寿郎立体化",
+      "published_at": "2026-12-23T09:57:35Z",
+      "duration_iso": "PT29S",
+      "duration_seconds": 29,
+      "views": 75,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=w32E04srNZY"
     },
     {
       "video_id": "t6NDXvI6i2g",
@@ -1230,15 +1230,15 @@
       "url": "https://www.youtube.com/watch?v=t6NDXvI6i2g"
     },
     {
-      "video_id": "bLFwqJpKL8I",
-      "title": "進撃の巨人実写映画、監督バヨナとマシ・オカが名を連ねる",
-      "published_at": "2026-12-22T10:12:18Z",
-      "duration_iso": "PT44S",
-      "duration_seconds": 44,
-      "views": 53,
-      "likes": 1,
+      "video_id": "Kj5pd6jsOeQ",
+      "title": "相手の気持ちを尊重しながら好意を伝える方法",
+      "published_at": "2026-12-23T00:59:20Z",
+      "duration_iso": "PT3M42S",
+      "duration_seconds": 222,
+      "views": 0,
+      "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=bLFwqJpKL8I"
+      "url": "https://www.youtube.com/watch?v=Kj5pd6jsOeQ"
     },
     {
       "video_id": "5GpFkXOVy2s",
