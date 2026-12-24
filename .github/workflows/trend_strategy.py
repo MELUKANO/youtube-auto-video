@@ -768,21 +768,37 @@ def main():
         )
 
     # 出典付きニュースを優先し、公式企画も候補として残す
+
+    # 雑学・謎・設定など、視聴者が知りたくなるテーマを優先
     base_scores = {
         "Google News": 3.8,
         "Current topic override": 4.3
     }
 
+    trivia_terms = [
+        "雑学", "裏設定", "伏線", "なぜ", "理由",
+        "仕組み", "秘密", "謎", "正体", "元ネタ",
+        "小ネタ", "意外", "由来", "隠された",
+        "初期設定", "比較", "隠し要素"
+    ]
+
+    commercial_terms = [
+        "グッズ", "商品", "発売", "予約",
+        "販売", "価格", "値段", "キャンペーン",
+        "コラボカフェ", "購入特典", "受注販売"
+    ]
+
     for item in available:
+        title_text = clean(item.get("title", ""))
+        summary_text = clean(item.get("summary", ""))
+
         score = base_scores.get(
             item["source"],
             1.0
         )
 
         if item["source"] == "Google News":
-            summary_length = len(
-                clean(item.get("summary", ""))
-            )
+            summary_length = len(summary_text)
 
             if item["headline_only"]:
                 score -= 1.0
@@ -795,13 +811,29 @@ def main():
             else:
                 score += 0.8
 
-        elif len(item["summary"]) >= 120:
+        elif len(summary_text) >= 120:
             score += 0.35
+
+        # 雑学・謎・設定に関するキーワードを加点
+        trivia_hits = sum(
+            1 for word in trivia_terms
+            if word in title_text or word in summary_text
+        )
+
+        score += min(1.4, trivia_hits * 0.35)
+
+        # 商品・発売情報の羅列になりやすいテーマは減点
+        commercial_hits = sum(
+            1 for word in commercial_terms
+            if word in title_text
+        )
+
+        score -= min(2.4, commercial_hits * 0.65)
 
         if item["link"]:
             score += 0.2
 
-        if 8 <= len(item["title"]) <= 65:
+        if 8 <= len(title_text) <= 65:
             score += 0.2
 
         published = parse_date(
@@ -814,10 +846,11 @@ def main():
                 - published.astimezone(JST)
             ).total_seconds() / 3600
 
+            # 新しさは評価するが、雑学の質より優先しない
             if 0 <= age_hours <= 24:
-                score += 0.4
+                score += 0.25
             elif 24 < age_hours <= 72:
-                score += 0.2
+                score += 0.1
 
         genre_data = performance.get(
             item["genre"],
@@ -849,9 +882,20 @@ def main():
             "median_vph"
         )
 
+        item["trivia_keyword_hits"] = trivia_hits
+        item["commercial_keyword_hits"] = commercial_hits
+
         item["score"] = round(
             score + bonus, 3
         )
+
+    available.sort(
+        key=lambda x: x["score"],
+        reverse=True
+    )
+
+    selected = available[0]
+
 
     available.sort(
         key=lambda x: x["score"],
