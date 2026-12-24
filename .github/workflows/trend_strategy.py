@@ -626,10 +626,17 @@ def main():
 
     news_count = 0
 
+
     for term in terms:
+        search_query = (
+            term
+            + " (雑学 OR 裏設定 OR 伏線 OR なぜ OR 理由 "
+            "OR 仕組み OR 秘密 OR 謎 OR 元ネタ)"
+        )
+
         url = (
             "https://news.google.com/rss/search?q="
-            + quote(term + " ニュース", safe="")
+            + quote(search_query, safe="")
             + "&hl=ja&gl=JP&ceid=JP:ja"
         )
 
@@ -638,6 +645,7 @@ def main():
 
         for item in items:
             add(item, "Google News")
+
 
     print("GOOGLE NEWS ITEMS:", news_count)
 
@@ -689,28 +697,10 @@ def main():
             genre_override=genre
         )
 
-    # 期間限定の公式トレンド企画
-    # add()の7日経過フィルターで自動的に期限切れになる
-    add(
-        {
-            "title": "マリオカート ワールドVer.1.9.0の新要素3つ",
-            "summary": (
-                "任天堂公式の更新情報によると、Ver.1.9.0では"
-                "既存コースをアレンジした新コースが8つ追加され、"
-                "サバイバルに「ハネラリー」と「まねきネコラリー」の"
-                "2ルートが加わった。さらに最近のレースやバトルの"
-                "リプレイが自動保存され、メニューから見返せる"
-                "機能も追加された。"
-            ),
-            "link": (
-                "https://www.nintendo.com/jp/topics/article/"
-                "8ec3b6ba-2029-401f-bdf5-c4822e96db09"
-            ),
-            "published_at": "2026-11-25T12:00:00+09:00"
-        },
-        "Current topic override",
-        genre_override="エンタメ・ゲーム"
-    )
+
+    # 固定の古いニュースを自動採用しない。
+    # 毎回、最新の出典付き候補からテーマを選ぶ。
+
 
     all_candidates = list(
         candidates.values()
