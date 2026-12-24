@@ -1,28 +1,18 @@
 {
   "channel_id": "UCatosUXnN66EsQM2EfgPpcQ",
   "channel_title": "ああああ@    ランニング・読書・仕事で人生を変える、マラソンサブスリー目指す",
-  "updated_at_jst": "2026-12-23T20:56:19.985086+09:00",
+  "updated_at_jst": "2026-12-24T21:00:39.174429+09:00",
   "data_sources": {
     "daily_channel_analytics": "YouTube Analytics API",
     "video_metadata_and_statistics": "YouTube Data API"
   },
   "period": {
-    "start": "2026-10-24",
-    "end": "2026-12-22",
+    "start": "2026-10-25",
+    "end": "2026-12-23",
     "timezone": "Asia/Tokyo"
   },
   "daily_data_count": 58,
   "daily_data": [
-    {
-      "day": "2026-10-24",
-      "views": 2873,
-      "watch_minutes": 357.0,
-      "average_view_seconds": 18.0,
-      "subscribers_gained": 0,
-      "subscribers_lost": 0,
-      "likes": 11,
-      "comments": 1
-    },
     {
       "day": "2026-10-25",
       "views": 2566,
@@ -575,8 +565,8 @@
     },
     {
       "day": "2026-12-19",
-      "views": 3514,
-      "watch_minutes": 414.0,
+      "views": 3471,
+      "watch_minutes": 412.0,
       "average_view_seconds": 19.0,
       "subscribers_gained": 1,
       "subscribers_lost": 1,
@@ -592,19 +582,29 @@
       "subscribers_lost": 0,
       "likes": 5,
       "comments": 0
+    },
+    {
+      "day": "2026-12-21",
+      "views": 2473,
+      "watch_minutes": 166.0,
+      "average_view_seconds": 12.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "likes": 5,
+      "comments": 0
     }
   ],
   "comparison": {
     "comparison_available": false,
     "previous_3_days": [
-      "2026-12-17",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
     "recent_3_days": [
-      "2026-12-20",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "daily_views_previous_3_days": null,
     "daily_views_last_3_days": null,
@@ -623,23 +623,12 @@
       "url": "https://www.youtube.com/watch?v=fnblrNZYmLw"
     },
     {
-      "video_id": "2sIxN118Xo4",
-      "title": "ドラゴンボールがつまんでつなげてますこっと全 10 種各 400 円",
-      "published_at": "2026-12-16T16:10:44Z",
-      "duration_iso": "PT30S",
-      "duration_seconds": 30,
-      "views": 1100,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=2sIxN118Xo4"
-    },
-    {
       "video_id": "dJNdl5GS_ks",
       "title": "カプコンフィギュアビルダーモンスターハンターPlus第31弾でゾ・シアのストーンVer.完成！",
       "published_at": "2026-12-17T07:16:10Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 1065,
+      "views": 1068,
       "likes": 5,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=dJNdl5GS_ks"
@@ -650,7 +639,7 @@
       "published_at": "2026-12-18T11:14:39Z",
       "duration_iso": "PT47S",
       "duration_seconds": 47,
-      "views": 1058,
+      "views": 1063,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Ntaxg9FZxWU"
@@ -667,23 +656,12 @@
       "url": "https://www.youtube.com/watch?v=ErxM1I-8CbM"
     },
     {
-      "video_id": "aOsAC0dxo04",
-      "title": "12 月 26 日発売「プラコミック」ドラえもん、ランナーに名場面ずらり！",
-      "published_at": "2026-12-16T10:30:39Z",
-      "duration_iso": "PT33S",
-      "duration_seconds": 33,
-      "views": 1057,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=aOsAC0dxo04"
-    },
-    {
       "video_id": "rgmjndHGvjQ",
       "title": "岸本氏、12 年ぶり『NARUTO』新作連載で「火影になる前の覚悟」を半年で語ろうと力描き",
       "published_at": "2026-12-19T09:23:03Z",
       "duration_iso": "PT32S",
       "duration_seconds": 32,
-      "views": 1052,
+      "views": 1053,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=rgmjndHGvjQ"
@@ -716,10 +694,32 @@
       "published_at": "2026-12-16T19:26:20Z",
       "duration_iso": "PT28S",
       "duration_seconds": 28,
-      "views": 1041,
+      "views": 1042,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=v-FLPoW5PUQ"
+    },
+    {
+      "video_id": "mKuwDvsrvqM",
+      "title": "ゼルダ実写初映像が任天堂 Direct で公開されるが注意が必要",
+      "published_at": "2026-12-20T02:07:55Z",
+      "duration_iso": "PT32S",
+      "duration_seconds": 32,
+      "views": 1018,
+      "likes": 6,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=mKuwDvsrvqM"
+    },
+    {
+      "video_id": "PV1qqisGvsE",
+      "title": "ファイナルファンタジーぬいぐるみ 4 種が 2027 年 4 月 17 日発売！",
+      "published_at": "2026-12-17T11:49:39Z",
+      "duration_iso": "PT38S",
+      "duration_seconds": 38,
+      "views": 1008,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=PV1qqisGvsE"
     }
   ],
   "all_videos": [
@@ -735,23 +735,12 @@
       "url": "https://www.youtube.com/watch?v=fnblrNZYmLw"
     },
     {
-      "video_id": "2sIxN118Xo4",
-      "title": "ドラゴンボールがつまんでつなげてますこっと全 10 種各 400 円",
-      "published_at": "2026-12-16T16:10:44Z",
-      "duration_iso": "PT30S",
-      "duration_seconds": 30,
-      "views": 1100,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=2sIxN118Xo4"
-    },
-    {
       "video_id": "dJNdl5GS_ks",
       "title": "カプコンフィギュアビルダーモンスターハンターPlus第31弾でゾ・シアのストーンVer.完成！",
       "published_at": "2026-12-17T07:16:10Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 1065,
+      "views": 1068,
       "likes": 5,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=dJNdl5GS_ks"
@@ -762,7 +751,7 @@
       "published_at": "2026-12-18T11:14:39Z",
       "duration_iso": "PT47S",
       "duration_seconds": 47,
-      "views": 1058,
+      "views": 1063,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Ntaxg9FZxWU"
@@ -779,23 +768,12 @@
       "url": "https://www.youtube.com/watch?v=ErxM1I-8CbM"
     },
     {
-      "video_id": "aOsAC0dxo04",
-      "title": "12 月 26 日発売「プラコミック」ドラえもん、ランナーに名場面ずらり！",
-      "published_at": "2026-12-16T10:30:39Z",
-      "duration_iso": "PT33S",
-      "duration_seconds": 33,
-      "views": 1057,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=aOsAC0dxo04"
-    },
-    {
       "video_id": "rgmjndHGvjQ",
       "title": "岸本氏、12 年ぶり『NARUTO』新作連載で「火影になる前の覚悟」を半年で語ろうと力描き",
       "published_at": "2026-12-19T09:23:03Z",
       "duration_iso": "PT32S",
       "duration_seconds": 32,
-      "views": 1052,
+      "views": 1053,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=rgmjndHGvjQ"
@@ -828,7 +806,7 @@
       "published_at": "2026-12-16T19:26:20Z",
       "duration_iso": "PT28S",
       "duration_seconds": 28,
-      "views": 1041,
+      "views": 1042,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=v-FLPoW5PUQ"
@@ -861,7 +839,7 @@
       "published_at": "2026-12-20T09:26:02Z",
       "duration_iso": "PT34S",
       "duration_seconds": 34,
-      "views": 999,
+      "views": 1000,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=LcVoa7p0dJQ"
@@ -872,7 +850,7 @@
       "published_at": "2026-12-16T22:18:25Z",
       "duration_iso": "PT36S",
       "duration_seconds": 36,
-      "views": 988,
+      "views": 989,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=OpSptjsYbsY"
@@ -883,10 +861,32 @@
       "published_at": "2026-12-20T16:21:10Z",
       "duration_iso": "PT39S",
       "duration_seconds": 39,
-      "views": 967,
+      "views": 966,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=0owHfgbWeP4"
+    },
+    {
+      "video_id": "-66RPvjvKzo",
+      "title": "ダイソー110円でクレヨンしんちゃんシロプラコップ登場！わたあめデザイン",
+      "published_at": "2026-12-23T16:31:29Z",
+      "duration_iso": "PT28S",
+      "duration_seconds": 28,
+      "views": 908,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=-66RPvjvKzo"
+    },
+    {
+      "video_id": "OVAA0SIC05U",
+      "title": "ドラゴンボールチェンジアーツ、ホイポイカプセルからブルマのバイクが変形する！12 月 26 日発売",
+      "published_at": "2026-12-23T07:10:51Z",
+      "duration_iso": "PT37S",
+      "duration_seconds": 37,
+      "views": 826,
+      "likes": 2,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
     },
     {
       "video_id": "Q9WugoWYkok",
@@ -894,7 +894,7 @@
       "published_at": "2026-12-18T02:17:54Z",
       "duration_iso": "PT34S",
       "duration_seconds": 34,
-      "views": 824,
+      "views": 826,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Q9WugoWYkok"
@@ -938,7 +938,7 @@
       "published_at": "2026-12-18T15:55:32Z",
       "duration_iso": "PT12S",
       "duration_seconds": 12,
-      "views": 568,
+      "views": 593,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=E1JJ-w-xx60"
@@ -949,7 +949,7 @@
       "published_at": "2026-12-21T02:14:48Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 563,
+      "views": 565,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=4HNNQIEG9uc"
@@ -960,7 +960,7 @@
       "published_at": "2026-12-20T15:14:57Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 506,
+      "views": 536,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=42Ony6IK6Bo"
@@ -971,32 +971,10 @@
       "published_at": "2026-12-21T22:11:44Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 457,
+      "views": 463,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=S_ZJr_w7n6k"
-    },
-    {
-      "video_id": "c2Xx375HROY",
-      "title": "門脇聡総作画監督による進撃の巨人描き下ろしグッズが登場！海外も開催決定",
-      "published_at": "2026-12-15T20:32:47Z",
-      "duration_iso": "PT27S",
-      "duration_seconds": 27,
-      "views": 350,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=c2Xx375HROY"
-    },
-    {
-      "video_id": "MRESQRKGJGU",
-      "title": "『薬屋のひとりごと』劇場版公開に向け、『名探偵コナン』の青山剛昌氏が描き下ろした応援イラス",
-      "published_at": "2026-12-15T23:13:19Z",
-      "duration_iso": "PT27S",
-      "duration_seconds": 27,
-      "views": 297,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=MRESQRKGJGU"
     },
     {
       "video_id": "hxLIyzmGo8E",
@@ -1015,10 +993,32 @@
       "published_at": "2026-12-23T03:22:03Z",
       "duration_iso": "PT23S",
       "duration_seconds": 23,
-      "views": 268,
+      "views": 292,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=0K58SGX11FE"
+    },
+    {
+      "video_id": "X788ZTKK36I",
+      "title": "進撃の巨人３』Steam版更新！コントローラー認識不能など不具合修正で快適に戦える",
+      "published_at": "2026-12-22T16:46:30Z",
+      "duration_iso": "PT25S",
+      "duration_seconds": 25,
+      "views": 276,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=X788ZTKK36I"
+    },
+    {
+      "video_id": "RT59pYy_1IY",
+      "title": "呪術廻戦第4期、小清水亜美と沢城みゆきのキャスティングが決定した理由",
+      "published_at": "2026-12-19T15:06:20Z",
+      "duration_iso": "PT16S",
+      "duration_seconds": 16,
+      "views": 272,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=RT59pYy_1IY"
     },
     {
       "video_id": "pJaTfxC7qtk",
@@ -1032,48 +1032,15 @@
       "url": "https://www.youtube.com/watch?v=pJaTfxC7qtk"
     },
     {
-      "video_id": "RT59pYy_1IY",
-      "title": "呪術廻戦第4期、小清水亜美と沢城みゆきのキャスティングが決定した理由",
-      "published_at": "2026-12-19T15:06:20Z",
-      "duration_iso": "PT16S",
-      "duration_seconds": 16,
-      "views": 262,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=RT59pYy_1IY"
-    },
-    {
-      "video_id": "X788ZTKK36I",
-      "title": "進撃の巨人３』Steam版更新！コントローラー認識不能など不具合修正で快適に戦える",
-      "published_at": "2026-12-22T16:46:30Z",
-      "duration_iso": "PT25S",
-      "duration_seconds": 25,
-      "views": 255,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=X788ZTKK36I"
-    },
-    {
       "video_id": "GjORLwHoUP0",
       "title": "鬼滅の刃一番くじ「遊郭編」宇髄天元や妓夫太郎、2026 年 12 月発売決定！",
       "published_at": "2026-12-21T07:20:18Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 250,
+      "views": 251,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=GjORLwHoUP0"
-    },
-    {
-      "video_id": "OVAA0SIC05U",
-      "title": "ドラゴンボールチェンジアーツ、ホイポイカプセルからブルマのバイクが変形する！12 月 26 日発売",
-      "published_at": "2026-12-23T07:10:51Z",
-      "duration_iso": "PT37S",
-      "duration_seconds": 37,
-      "views": 248,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
     },
     {
       "video_id": "bLFwqJpKL8I",
@@ -1081,7 +1048,7 @@
       "published_at": "2026-12-22T10:12:18Z",
       "duration_iso": "PT44S",
       "duration_seconds": 44,
-      "views": 225,
+      "views": 229,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=bLFwqJpKL8I"
@@ -1131,6 +1098,17 @@
       "url": "https://www.youtube.com/watch?v=x7iLKMSAkiQ"
     },
     {
+      "video_id": "yYZS5ESveC8",
+      "title": "乃木坂配信中 伊藤理々杏ラスト！山下美月とポケモンルームで挑む卒業記念のポケカ開封【りりした】",
+      "published_at": "2026-12-21T18:49:52Z",
+      "duration_iso": "PT18S",
+      "duration_seconds": 18,
+      "views": 161,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=yYZS5ESveC8"
+    },
+    {
       "video_id": "X8c_S1MiIIE",
       "title": "阪神から西武移籍の津田、埼玉は「クレヨンしんちゃん」！所沢防衛隊結成意欲",
       "published_at": "2026-12-17T03:22:51Z",
@@ -1142,15 +1120,15 @@
       "url": "https://www.youtube.com/watch?v=X8c_S1MiIIE"
     },
     {
-      "video_id": "yYZS5ESveC8",
-      "title": "乃木坂配信中 伊藤理々杏ラスト！山下美月とポケモンルームで挑む卒業記念のポケカ開封【りりした】",
-      "published_at": "2026-12-21T18:49:52Z",
-      "duration_iso": "PT18S",
-      "duration_seconds": 18,
-      "views": 158,
-      "likes": 1,
+      "video_id": "8kAUmH3uzj4",
+      "title": "ゼロジーアクト『名探偵コナン』新作グッズ、12 月 23 日予約スタート！",
+      "published_at": "2026-12-23T12:10:31Z",
+      "duration_iso": "PT29S",
+      "duration_seconds": 29,
+      "views": 135,
+      "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=yYZS5ESveC8"
+      "url": "https://www.youtube.com/watch?v=8kAUmH3uzj4"
     },
     {
       "video_id": "3IHbAf6iGAU",
@@ -1169,21 +1147,32 @@
       "published_at": "2026-12-20T10:52:37Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 111,
+      "views": 107,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=9wCe9uBK-Q0"
     },
     {
-      "video_id": "xDAUM5ArfYI",
-      "title": "鬼殺隊 4 人で鬼 1 人、ガンホー新作モバイル 2027 春変速 PVP",
-      "published_at": "2026-12-16T04:22:37Z",
+      "video_id": "RQXhLVM06vk",
+      "title": "ポケモン×POTR コラボバッグのメタモン内装へんしんの正体を公開！",
+      "published_at": "2026-12-23T20:09:25Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 86,
+      "views": 106,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=xDAUM5ArfYI"
+      "url": "https://www.youtube.com/watch?v=RQXhLVM06vk"
+    },
+    {
+      "video_id": "w32E04srNZY",
+      "title": "鬼滅の刃とクラフトホリックコラボ、パジャマ姿でうさぎを抱く煉獄杏寿郎立体化",
+      "published_at": "2026-12-23T09:57:35Z",
+      "duration_iso": "PT29S",
+      "duration_seconds": 29,
+      "views": 92,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=w32E04srNZY"
     },
     {
       "video_id": "vpGMQUuVGNA",
@@ -1197,37 +1186,59 @@
       "url": "https://www.youtube.com/watch?v=vpGMQUuVGNA"
     },
     {
-      "video_id": "q7n0XxWL0DI",
-      "title": "星のカービィ×BREEZE キッズ服全 12 点、元旦発売！",
-      "published_at": "2026-12-22T07:49:17Z",
-      "duration_iso": "PT31S",
-      "duration_seconds": 31,
-      "views": 80,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=q7n0XxWL0DI"
-    },
-    {
-      "video_id": "w32E04srNZY",
-      "title": "鬼滅の刃とクラフトホリックコラボ、パジャマ姿でうさぎを抱く煉獄杏寿郎立体化",
-      "published_at": "2026-12-23T09:57:35Z",
-      "duration_iso": "PT29S",
-      "duration_seconds": 29,
-      "views": 75,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=w32E04srNZY"
-    },
-    {
       "video_id": "t6NDXvI6i2g",
       "title": "ユーハイム×ポケモンバレンタイン、ピカチュウとゲンガーの個包装がシェアしやすい！",
       "published_at": "2026-12-19T16:04:34Z",
       "duration_iso": "PT42S",
       "duration_seconds": 42,
-      "views": 70,
+      "views": 72,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=t6NDXvI6i2g"
+    },
+    {
+      "video_id": "q7n0XxWL0DI",
+      "title": "星のカービィ×BREEZE キッズ服全 12 点、元旦発売！",
+      "published_at": "2026-12-22T07:49:17Z",
+      "duration_iso": "PT31S",
+      "duration_seconds": 31,
+      "views": 66,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=q7n0XxWL0DI"
+    },
+    {
+      "video_id": "rt1AY52jRKo",
+      "title": "わたぼうが淡路島にやってくる！ドラゴンクエストアイランド限定グリーティング開催12月26日",
+      "published_at": "2026-12-24T03:30:50Z",
+      "duration_iso": "PT27S",
+      "duration_seconds": 27,
+      "views": 57,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=rt1AY52jRKo"
+    },
+    {
+      "video_id": "pubNC2TehCc",
+      "title": "実写映画『ゼルダの伝説』日本公開が 1 日前倒し！2027 年 4 月 29 日",
+      "published_at": "2026-12-24T07:27:31Z",
+      "duration_iso": "PT33S",
+      "duration_seconds": 33,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=pubNC2TehCc"
+    },
+    {
+      "video_id": "pTvxf6FTEig",
+      "title": "目線や表情から相手の気持ちは分かるのか",
+      "published_at": "2026-12-24T01:06:04Z",
+      "duration_iso": "PT3M25S",
+      "duration_seconds": 205,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=pTvxf6FTEig"
     },
     {
       "video_id": "Kj5pd6jsOeQ",
@@ -1261,17 +1272,6 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=K9p41wyYgnk"
-    },
-    {
-      "video_id": "thA5kXhhZRM",
-      "title": "朝食を食べることにはどんな意味がある？",
-      "published_at": "2026-12-16T09:29:48Z",
-      "duration_iso": "PT3M54S",
-      "duration_seconds": 234,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=thA5kXhhZRM"
     }
   ],
   "video_data_scope": {
