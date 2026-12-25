@@ -1,28 +1,18 @@
 {
   "channel_id": "UCatosUXnN66EsQM2EfgPpcQ",
   "channel_title": "ああああ@    ランニング・読書・仕事で人生を変える、マラソンサブスリー目指す",
-  "updated_at_jst": "2026-12-24T21:00:39.174429+09:00",
+  "updated_at_jst": "2026-12-25T20:53:08.220339+09:00",
   "data_sources": {
     "daily_channel_analytics": "YouTube Analytics API",
     "video_metadata_and_statistics": "YouTube Data API"
   },
   "period": {
-    "start": "2026-10-25",
-    "end": "2026-12-23",
+    "start": "2026-10-26",
+    "end": "2026-12-24",
     "timezone": "Asia/Tokyo"
   },
   "daily_data_count": 58,
   "daily_data": [
-    {
-      "day": "2026-10-25",
-      "views": 2566,
-      "watch_minutes": 435.0,
-      "average_view_seconds": 22.0,
-      "subscribers_gained": 1,
-      "subscribers_lost": 0,
-      "likes": 12,
-      "comments": 1
-    },
     {
       "day": "2026-10-26",
       "views": 2411,
@@ -575,8 +565,8 @@
     },
     {
       "day": "2026-12-20",
-      "views": 3629,
-      "watch_minutes": 345.0,
+      "views": 3608,
+      "watch_minutes": 342.0,
       "average_view_seconds": 18.0,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
@@ -592,19 +582,29 @@
       "subscribers_lost": 0,
       "likes": 5,
       "comments": 0
+    },
+    {
+      "day": "2026-12-22",
+      "views": 1364,
+      "watch_minutes": 90.0,
+      "average_view_seconds": 14.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 1,
+      "likes": 1,
+      "comments": 0
     }
   ],
   "comparison": {
     "comparison_available": false,
     "previous_3_days": [
-      "2026-12-18",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ],
     "recent_3_days": [
-      "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "daily_views_previous_3_days": null,
     "daily_views_last_3_days": null,
@@ -628,10 +628,21 @@
       "published_at": "2026-12-17T07:16:10Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 1068,
+      "views": 1071,
       "likes": 5,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=dJNdl5GS_ks"
+    },
+    {
+      "video_id": "-66RPvjvKzo",
+      "title": "ダイソー110円でクレヨンしんちゃんシロプラコップ登場！わたあめデザイン",
+      "published_at": "2026-12-23T16:31:29Z",
+      "duration_iso": "PT28S",
+      "duration_seconds": 28,
+      "views": 1070,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=-66RPvjvKzo"
     },
     {
       "video_id": "Ntaxg9FZxWU",
@@ -639,7 +650,7 @@
       "published_at": "2026-12-18T11:14:39Z",
       "duration_iso": "PT47S",
       "duration_seconds": 47,
-      "views": 1063,
+      "views": 1065,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Ntaxg9FZxWU"
@@ -661,7 +672,7 @@
       "published_at": "2026-12-19T09:23:03Z",
       "duration_iso": "PT32S",
       "duration_seconds": 32,
-      "views": 1053,
+      "views": 1055,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=rgmjndHGvjQ"
@@ -687,17 +698,6 @@
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
-    },
-    {
-      "video_id": "v-FLPoW5PUQ",
-      "title": "クレヨンしんちゃん」ヘンダーランドの 8 点セットが 12/19 アベイル！映画ポスタークッション付き",
-      "published_at": "2026-12-16T19:26:20Z",
-      "duration_iso": "PT28S",
-      "duration_seconds": 28,
-      "views": 1042,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=v-FLPoW5PUQ"
     },
     {
       "video_id": "mKuwDvsrvqM",
@@ -740,10 +740,21 @@
       "published_at": "2026-12-17T07:16:10Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 1068,
+      "views": 1071,
       "likes": 5,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=dJNdl5GS_ks"
+    },
+    {
+      "video_id": "-66RPvjvKzo",
+      "title": "ダイソー110円でクレヨンしんちゃんシロプラコップ登場！わたあめデザイン",
+      "published_at": "2026-12-23T16:31:29Z",
+      "duration_iso": "PT28S",
+      "duration_seconds": 28,
+      "views": 1070,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=-66RPvjvKzo"
     },
     {
       "video_id": "Ntaxg9FZxWU",
@@ -751,7 +762,7 @@
       "published_at": "2026-12-18T11:14:39Z",
       "duration_iso": "PT47S",
       "duration_seconds": 47,
-      "views": 1063,
+      "views": 1065,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Ntaxg9FZxWU"
@@ -773,7 +784,7 @@
       "published_at": "2026-12-19T09:23:03Z",
       "duration_iso": "PT32S",
       "duration_seconds": 32,
-      "views": 1053,
+      "views": 1055,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=rgmjndHGvjQ"
@@ -799,17 +810,6 @@
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
-    },
-    {
-      "video_id": "v-FLPoW5PUQ",
-      "title": "クレヨンしんちゃん」ヘンダーランドの 8 点セットが 12/19 アベイル！映画ポスタークッション付き",
-      "published_at": "2026-12-16T19:26:20Z",
-      "duration_iso": "PT28S",
-      "duration_seconds": 28,
-      "views": 1042,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=v-FLPoW5PUQ"
     },
     {
       "video_id": "mKuwDvsrvqM",
@@ -845,17 +845,6 @@
       "url": "https://www.youtube.com/watch?v=LcVoa7p0dJQ"
     },
     {
-      "video_id": "OpSptjsYbsY",
-      "title": "ポケカABC 第二ラウンド配信決定！形勢判断 AI「PBS」が初導入で戦略が変わる",
-      "published_at": "2026-12-16T22:18:25Z",
-      "duration_iso": "PT36S",
-      "duration_seconds": 36,
-      "views": 989,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=OpSptjsYbsY"
-    },
-    {
       "video_id": "0owHfgbWeP4",
       "title": "ゴッドバレー事件、尾田氏スケッチでロジャーら伝説大集合の真実が明かされる",
       "published_at": "2026-12-20T16:21:10Z",
@@ -867,24 +856,13 @@
       "url": "https://www.youtube.com/watch?v=0owHfgbWeP4"
     },
     {
-      "video_id": "-66RPvjvKzo",
-      "title": "ダイソー110円でクレヨンしんちゃんシロプラコップ登場！わたあめデザイン",
-      "published_at": "2026-12-23T16:31:29Z",
-      "duration_iso": "PT28S",
-      "duration_seconds": 28,
-      "views": 908,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=-66RPvjvKzo"
-    },
-    {
       "video_id": "OVAA0SIC05U",
       "title": "ドラゴンボールチェンジアーツ、ホイポイカプセルからブルマのバイクが変形する！12 月 26 日発売",
       "published_at": "2026-12-23T07:10:51Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 826,
-      "likes": 2,
+      "views": 829,
+      "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
     },
@@ -905,7 +883,7 @@
       "published_at": "2026-12-21T20:27:21Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 786,
+      "views": 785,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=8TbCV_lM0eo"
@@ -938,7 +916,7 @@
       "published_at": "2026-12-18T15:55:32Z",
       "duration_iso": "PT12S",
       "duration_seconds": 12,
-      "views": 593,
+      "views": 616,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=E1JJ-w-xx60"
@@ -949,7 +927,7 @@
       "published_at": "2026-12-21T02:14:48Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 565,
+      "views": 566,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=4HNNQIEG9uc"
@@ -960,7 +938,7 @@
       "published_at": "2026-12-20T15:14:57Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 536,
+      "views": 540,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=42Ony6IK6Bo"
@@ -971,7 +949,7 @@
       "published_at": "2026-12-21T22:11:44Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 463,
+      "views": 465,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=S_ZJr_w7n6k"
@@ -993,10 +971,21 @@
       "published_at": "2026-12-23T03:22:03Z",
       "duration_iso": "PT23S",
       "duration_seconds": 23,
-      "views": 292,
+      "views": 295,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=0K58SGX11FE"
+    },
+    {
+      "video_id": "-DD2BfgXLng",
+      "title": "ガンプラが映画のように！スネキチの撮影術か？",
+      "published_at": "2026-12-24T12:45:17Z",
+      "duration_iso": "PT31S",
+      "duration_seconds": 31,
+      "views": 292,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=-DD2BfgXLng"
     },
     {
       "video_id": "X788ZTKK36I",
@@ -1004,7 +993,7 @@
       "published_at": "2026-12-22T16:46:30Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 276,
+      "views": 283,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=X788ZTKK36I"
@@ -1015,7 +1004,7 @@
       "published_at": "2026-12-19T15:06:20Z",
       "duration_iso": "PT16S",
       "duration_seconds": 16,
-      "views": 272,
+      "views": 278,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=RT59pYy_1IY"
@@ -1026,7 +1015,7 @@
       "published_at": "2026-12-18T17:00:13Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 268,
+      "views": 269,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=pJaTfxC7qtk"
@@ -1070,7 +1059,7 @@
       "published_at": "2026-12-21T10:48:23Z",
       "duration_iso": "PT23S",
       "duration_seconds": 23,
-      "views": 218,
+      "views": 219,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Ta2hI6NbXSw"
@@ -1081,7 +1070,7 @@
       "published_at": "2026-12-18T09:48:41Z",
       "duration_iso": "PT34S",
       "duration_seconds": 34,
-      "views": 204,
+      "views": 205,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=tW0v5W1d_Bk"
@@ -1120,17 +1109,6 @@
       "url": "https://www.youtube.com/watch?v=X8c_S1MiIIE"
     },
     {
-      "video_id": "8kAUmH3uzj4",
-      "title": "ゼロジーアクト『名探偵コナン』新作グッズ、12 月 23 日予約スタート！",
-      "published_at": "2026-12-23T12:10:31Z",
-      "duration_iso": "PT29S",
-      "duration_seconds": 29,
-      "views": 135,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=8kAUmH3uzj4"
-    },
-    {
       "video_id": "3IHbAf6iGAU",
       "title": "全国から 700 作品が集まる第 8 回マイクラカップファイナリスト 28 チームが決定！",
       "published_at": "2026-12-22T12:41:36Z",
@@ -1140,6 +1118,17 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=3IHbAf6iGAU"
+    },
+    {
+      "video_id": "8kAUmH3uzj4",
+      "title": "ゼロジーアクト『名探偵コナン』新作グッズ、12 月 23 日予約スタート！",
+      "published_at": "2026-12-23T12:10:31Z",
+      "duration_iso": "PT29S",
+      "duration_seconds": 29,
+      "views": 123,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=8kAUmH3uzj4"
     },
     {
       "video_id": "9wCe9uBK-Q0",
@@ -1158,7 +1147,7 @@
       "published_at": "2026-12-23T20:09:25Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 106,
+      "views": 105,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=RQXhLVM06vk"
@@ -1169,7 +1158,7 @@
       "published_at": "2026-12-23T09:57:35Z",
       "duration_iso": "PT29S",
       "duration_seconds": 29,
-      "views": 92,
+      "views": 90,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=w32E04srNZY"
@@ -1180,7 +1169,7 @@
       "published_at": "2026-12-22T20:29:41Z",
       "duration_iso": "PT26S",
       "duration_seconds": 26,
-      "views": 80,
+      "views": 81,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=vpGMQUuVGNA"
@@ -1195,6 +1184,17 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=t6NDXvI6i2g"
+    },
+    {
+      "video_id": "fVkgVMUeVRs",
+      "title": "呪術廻戦 モチーフアイコンスタンプコレクション』に劇場版 0 の 6 人組が登場！",
+      "published_at": "2026-12-24T17:59:19Z",
+      "duration_iso": "PT39S",
+      "duration_seconds": 39,
+      "views": 68,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=fVkgVMUeVRs"
     },
     {
       "video_id": "q7n0XxWL0DI",
@@ -1213,7 +1213,7 @@
       "published_at": "2026-12-24T03:30:50Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 57,
+      "views": 53,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=rt1AY52jRKo"
@@ -1224,10 +1224,21 @@
       "published_at": "2026-12-24T07:27:31Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=pubNC2TehCc"
+    },
+    {
+      "video_id": "CGrfnlk5dGs",
+      "title": "人がつい嘘をついてしまう心理とは",
+      "published_at": "2026-12-25T01:03:45Z",
+      "duration_iso": "PT3M52S",
+      "duration_seconds": 232,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=CGrfnlk5dGs"
     },
     {
       "video_id": "pTvxf6FTEig",
@@ -1261,17 +1272,6 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=5GpFkXOVy2s"
-    },
-    {
-      "video_id": "K9p41wyYgnk",
-      "title": "水分補給が身体に欠かせない理由",
-      "published_at": "2026-12-17T01:43:58Z",
-      "duration_iso": "PT4M19S",
-      "duration_seconds": 259,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=K9p41wyYgnk"
     }
   ],
   "video_data_scope": {
