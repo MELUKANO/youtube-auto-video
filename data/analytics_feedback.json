@@ -1,28 +1,18 @@
 {
   "channel_id": "UCatosUXnN66EsQM2EfgPpcQ",
   "channel_title": "ああああ@    ランニング・読書・仕事で人生を変える、マラソンサブスリー目指す",
-  "updated_at_jst": "2026-12-27T20:30:36.921408+09:00",
+  "updated_at_jst": "2026-12-28T22:48:29.015035+09:00",
   "data_sources": {
     "daily_channel_analytics": "YouTube Analytics API",
     "video_metadata_and_statistics": "YouTube Data API"
   },
   "period": {
-    "start": "2026-10-28",
-    "end": "2026-12-26",
+    "start": "2026-10-29",
+    "end": "2026-12-27",
     "timezone": "Asia/Tokyo"
   },
   "daily_data_count": 58,
   "daily_data": [
-    {
-      "day": "2026-10-28",
-      "views": 2249,
-      "watch_minutes": 256.0,
-      "average_view_seconds": 18.0,
-      "subscribers_gained": 0,
-      "subscribers_lost": 0,
-      "likes": 6,
-      "comments": 0
-    },
     {
       "day": "2026-10-29",
       "views": 3562,
@@ -575,8 +565,8 @@
     },
     {
       "day": "2026-12-23",
-      "views": 2267,
-      "watch_minutes": 275.0,
+      "views": 2251,
+      "watch_minutes": 273.0,
       "average_view_seconds": 22.0,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
@@ -592,19 +582,29 @@
       "subscribers_lost": 0,
       "likes": 1,
       "comments": 0
+    },
+    {
+      "day": "2026-12-25",
+      "views": 313,
+      "watch_minutes": 19.0,
+      "average_view_seconds": 10.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "likes": 0,
+      "comments": 0
     }
   ],
   "comparison": {
     "comparison_available": false,
     "previous_3_days": [
-      "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "recent_3_days": [
-      "2026-12-24",
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "daily_views_previous_3_days": null,
     "daily_views_last_3_days": null,
@@ -650,7 +650,7 @@
       "published_at": "2026-12-19T06:23:24Z",
       "duration_iso": "PT31S",
       "duration_seconds": 31,
-      "views": 1050,
+      "views": 1051,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=IWvNMPwvvcs"
@@ -661,7 +661,7 @@
       "published_at": "2026-12-18T18:46:02Z",
       "duration_iso": "PT36S",
       "duration_seconds": 36,
-      "views": 1049,
+      "views": 1050,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
@@ -689,6 +689,17 @@
       "url": "https://www.youtube.com/watch?v=LcVoa7p0dJQ"
     },
     {
+      "video_id": "ftvx9htxLYg",
+      "title": "ゼルダの伝説映画、ダジャレキャラがガッカリ招く理由",
+      "published_at": "2026-12-26T09:52:41Z",
+      "duration_iso": "PT25S",
+      "duration_seconds": 25,
+      "views": 998,
+      "likes": 2,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=ftvx9htxLYg"
+    },
+    {
       "video_id": "0owHfgbWeP4",
       "title": "ゴッドバレー事件、尾田氏スケッチでロジャーら伝説大集合の真実が明かされる",
       "published_at": "2026-12-20T16:21:10Z",
@@ -705,21 +716,10 @@
       "published_at": "2026-12-23T07:10:51Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 848,
+      "views": 850,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
-    },
-    {
-      "video_id": "Q9WugoWYkok",
-      "title": "倉木麻衣ギネス世界記録！『名探偵コナン』30周年特別展へ",
-      "published_at": "2026-12-18T02:17:54Z",
-      "duration_iso": "PT34S",
-      "duration_seconds": 34,
-      "views": 828,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Q9WugoWYkok"
     }
   ],
   "all_videos": [
@@ -762,7 +762,7 @@
       "published_at": "2026-12-19T06:23:24Z",
       "duration_iso": "PT31S",
       "duration_seconds": 31,
-      "views": 1050,
+      "views": 1051,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=IWvNMPwvvcs"
@@ -773,7 +773,7 @@
       "published_at": "2026-12-18T18:46:02Z",
       "duration_iso": "PT36S",
       "duration_seconds": 36,
-      "views": 1049,
+      "views": 1050,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
@@ -801,6 +801,17 @@
       "url": "https://www.youtube.com/watch?v=LcVoa7p0dJQ"
     },
     {
+      "video_id": "ftvx9htxLYg",
+      "title": "ゼルダの伝説映画、ダジャレキャラがガッカリ招く理由",
+      "published_at": "2026-12-26T09:52:41Z",
+      "duration_iso": "PT25S",
+      "duration_seconds": 25,
+      "views": 998,
+      "likes": 2,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=ftvx9htxLYg"
+    },
+    {
       "video_id": "0owHfgbWeP4",
       "title": "ゴッドバレー事件、尾田氏スケッチでロジャーら伝説大集合の真実が明かされる",
       "published_at": "2026-12-20T16:21:10Z",
@@ -817,32 +828,10 @@
       "published_at": "2026-12-23T07:10:51Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 848,
+      "views": 850,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
-    },
-    {
-      "video_id": "Q9WugoWYkok",
-      "title": "倉木麻衣ギネス世界記録！『名探偵コナン』30周年特別展へ",
-      "published_at": "2026-12-18T02:17:54Z",
-      "duration_iso": "PT34S",
-      "duration_seconds": 34,
-      "views": 828,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Q9WugoWYkok"
-    },
-    {
-      "video_id": "ftvx9htxLYg",
-      "title": "ゼルダの伝説映画、ダジャレキャラがガッカリ招く理由",
-      "published_at": "2026-12-26T09:52:41Z",
-      "duration_iso": "PT25S",
-      "duration_seconds": 25,
-      "views": 799,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=ftvx9htxLYg"
     },
     {
       "video_id": "8TbCV_lM0eo",
@@ -850,10 +839,21 @@
       "published_at": "2026-12-21T20:27:21Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 786,
+      "views": 788,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=8TbCV_lM0eo"
+    },
+    {
+      "video_id": "E1JJ-w-xx60",
+      "title": "植松伸夫×ケルト音楽『ファイナルファンタジー』名曲新解釈公演決定！",
+      "published_at": "2026-12-18T15:55:32Z",
+      "duration_iso": "PT12S",
+      "duration_seconds": 12,
+      "views": 718,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=E1JJ-w-xx60"
     },
     {
       "video_id": "ft2ywkiY45Q",
@@ -865,17 +865,6 @@
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ft2ywkiY45Q"
-    },
-    {
-      "video_id": "E1JJ-w-xx60",
-      "title": "植松伸夫×ケルト音楽『ファイナルファンタジー』名曲新解釈公演決定！",
-      "published_at": "2026-12-18T15:55:32Z",
-      "duration_iso": "PT12S",
-      "duration_seconds": 12,
-      "views": 688,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=E1JJ-w-xx60"
     },
     {
       "video_id": "Y0sWyhQcAgU",
@@ -894,10 +883,21 @@
       "published_at": "2026-12-21T02:14:48Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 571,
+      "views": 573,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=4HNNQIEG9uc"
+    },
+    {
+      "video_id": "e0Ugscz6bIo",
+      "title": "ポケモンカードゲーム30周年、トップ親子がAI活用でデッキ組み方と試合運びを徹底解説",
+      "published_at": "2026-12-28T08:02:57Z",
+      "duration_iso": "PT28S",
+      "duration_seconds": 28,
+      "views": 551,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=e0Ugscz6bIo"
     },
     {
       "video_id": "42Ony6IK6Bo",
@@ -911,15 +911,59 @@
       "url": "https://www.youtube.com/watch?v=42Ony6IK6Bo"
     },
     {
+      "video_id": "FmBGlG0FuTk",
+      "title": "ビルスの星に現れた謎の存在は、第六宇宙の破壊神だった！『ドラゴンボール超 ビルス』第 12 話「第六宇宙の破壊神",
+      "published_at": "2026-12-28T02:58:33Z",
+      "duration_iso": "PT33S",
+      "duration_seconds": 33,
+      "views": 495,
+      "likes": 4,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=FmBGlG0FuTk"
+    },
+    {
       "video_id": "S_ZJr_w7n6k",
       "title": "NARUTO-ナルト-忍劇 第七班役名＆ソロビジュアル公開！",
       "published_at": "2026-12-21T22:11:44Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 472,
+      "views": 479,
       "likes": 0,
       "comments": 1,
       "url": "https://www.youtube.com/watch?v=S_ZJr_w7n6k"
+    },
+    {
+      "video_id": "X788ZTKK36I",
+      "title": "進撃の巨人３』Steam版更新！コントローラー認識不能など不具合修正で快適に戦える",
+      "published_at": "2026-12-22T16:46:30Z",
+      "duration_iso": "PT25S",
+      "duration_seconds": 25,
+      "views": 302,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=X788ZTKK36I"
+    },
+    {
+      "video_id": "RT59pYy_1IY",
+      "title": "呪術廻戦第4期、小清水亜美と沢城みゆきのキャスティングが決定した理由",
+      "published_at": "2026-12-19T15:06:20Z",
+      "duration_iso": "PT16S",
+      "duration_seconds": 16,
+      "views": 300,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=RT59pYy_1IY"
+    },
+    {
+      "video_id": "0K58SGX11FE",
+      "title": "ONE PIECE 連載30周年「週刊少年ジャンプ」12月21日特大号、サンジ・ナミ背表紙と尾田っち新情報に注目！",
+      "published_at": "2026-12-23T03:22:03Z",
+      "duration_iso": "PT23S",
+      "duration_seconds": 23,
+      "views": 296,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=0K58SGX11FE"
     },
     {
       "video_id": "hxLIyzmGo8E",
@@ -931,39 +975,6 @@
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=hxLIyzmGo8E"
-    },
-    {
-      "video_id": "X788ZTKK36I",
-      "title": "進撃の巨人３』Steam版更新！コントローラー認識不能など不具合修正で快適に戦える",
-      "published_at": "2026-12-22T16:46:30Z",
-      "duration_iso": "PT25S",
-      "duration_seconds": 25,
-      "views": 294,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=X788ZTKK36I"
-    },
-    {
-      "video_id": "0K58SGX11FE",
-      "title": "ONE PIECE 連載30周年「週刊少年ジャンプ」12月21日特大号、サンジ・ナミ背表紙と尾田っち新情報に注目！",
-      "published_at": "2026-12-23T03:22:03Z",
-      "duration_iso": "PT23S",
-      "duration_seconds": 23,
-      "views": 293,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=0K58SGX11FE"
-    },
-    {
-      "video_id": "RT59pYy_1IY",
-      "title": "呪術廻戦第4期、小清水亜美と沢城みゆきのキャスティングが決定した理由",
-      "published_at": "2026-12-19T15:06:20Z",
-      "duration_iso": "PT16S",
-      "duration_seconds": 16,
-      "views": 293,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=RT59pYy_1IY"
     },
     {
       "video_id": "-DD2BfgXLng",
@@ -993,7 +1004,7 @@
       "published_at": "2026-12-21T07:20:18Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 255,
+      "views": 257,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=GjORLwHoUP0"
@@ -1004,7 +1015,7 @@
       "published_at": "2026-12-22T10:12:18Z",
       "duration_iso": "PT44S",
       "duration_seconds": 44,
-      "views": 229,
+      "views": 230,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=bLFwqJpKL8I"
@@ -1015,7 +1026,7 @@
       "published_at": "2026-12-19T18:15:55Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 223,
+      "views": 224,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=xGONmIGwKvQ"
@@ -1037,7 +1048,7 @@
       "published_at": "2026-12-18T09:48:41Z",
       "duration_iso": "PT34S",
       "duration_seconds": 34,
-      "views": 207,
+      "views": 213,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=tW0v5W1d_Bk"
@@ -1048,32 +1059,10 @@
       "published_at": "2026-12-21T18:49:52Z",
       "duration_iso": "PT18S",
       "duration_seconds": 18,
-      "views": 162,
+      "views": 169,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=yYZS5ESveC8"
-    },
-    {
-      "video_id": "x7iLKMSAkiQ",
-      "title": "12月第4週発売！台紙とカプセルがラメ入りした「ワンピース」ルフィ全 5 種の特別仕様がメタリックに輝く",
-      "published_at": "2026-12-18T06:40:49Z",
-      "duration_iso": "PT23S",
-      "duration_seconds": 23,
-      "views": 162,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=x7iLKMSAkiQ"
-    },
-    {
-      "video_id": "H2lJHLIgFmY",
-      "title": "刀鍛冶の里の鉄壁システムと女性不在理由を解説",
-      "published_at": "2026-12-27T02:35:30Z",
-      "duration_iso": "PT28S",
-      "duration_seconds": 28,
-      "views": 147,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=H2lJHLIgFmY"
     },
     {
       "video_id": "QvnK3MVz5t4",
@@ -1081,10 +1070,21 @@
       "published_at": "2026-12-26T03:16:19Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 132,
+      "views": 139,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=QvnK3MVz5t4"
+    },
+    {
+      "video_id": "H2lJHLIgFmY",
+      "title": "刀鍛冶の里の鉄壁システムと女性不在理由を解説",
+      "published_at": "2026-12-27T02:35:30Z",
+      "duration_iso": "PT28S",
+      "duration_seconds": 28,
+      "views": 137,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=H2lJHLIgFmY"
     },
     {
       "video_id": "3IHbAf6iGAU",
@@ -1125,7 +1125,7 @@
       "published_at": "2026-12-23T20:09:25Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 107,
+      "views": 108,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=RQXhLVM06vk"
@@ -1169,7 +1169,7 @@
       "published_at": "2026-12-24T17:59:19Z",
       "duration_iso": "PT39S",
       "duration_seconds": 39,
-      "views": 68,
+      "views": 67,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=fVkgVMUeVRs"
