@@ -1,28 +1,18 @@
 {
   "channel_id": "UCatosUXnN66EsQM2EfgPpcQ",
   "channel_title": "ああああ@    ランニング・読書・仕事で人生を変える、マラソンサブスリー目指す",
-  "updated_at_jst": "2026-12-28T22:48:29.015035+09:00",
+  "updated_at_jst": "2026-12-29T22:13:33.110144+09:00",
   "data_sources": {
     "daily_channel_analytics": "YouTube Analytics API",
     "video_metadata_and_statistics": "YouTube Data API"
   },
   "period": {
-    "start": "2026-10-29",
-    "end": "2026-12-27",
+    "start": "2026-10-30",
+    "end": "2026-12-28",
     "timezone": "Asia/Tokyo"
   },
   "daily_data_count": 58,
   "daily_data": [
-    {
-      "day": "2026-10-29",
-      "views": 3562,
-      "watch_minutes": 562.0,
-      "average_view_seconds": 20.0,
-      "subscribers_gained": 1,
-      "subscribers_lost": 1,
-      "likes": 15,
-      "comments": 0
-    },
     {
       "day": "2026-10-30",
       "views": 5564,
@@ -575,7 +565,7 @@
     },
     {
       "day": "2026-12-24",
-      "views": 659,
+      "views": 653,
       "watch_minutes": 47.0,
       "average_view_seconds": 13.0,
       "subscribers_gained": 1,
@@ -592,19 +582,29 @@
       "subscribers_lost": 0,
       "likes": 0,
       "comments": 0
+    },
+    {
+      "day": "2026-12-26",
+      "views": 1064,
+      "watch_minutes": 76.0,
+      "average_view_seconds": 12.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "likes": 2,
+      "comments": 1
     }
   ],
   "comparison": {
     "comparison_available": false,
     "previous_3_days": [
-      "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "recent_3_days": [
-      "2026-12-25",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ],
     "daily_views_previous_3_days": null,
     "daily_views_last_3_days": null,
@@ -623,17 +623,6 @@
       "url": "https://www.youtube.com/watch?v=-66RPvjvKzo"
     },
     {
-      "video_id": "Ntaxg9FZxWU",
-      "title": "マインクラフト PC 版が年 1 レベルの希少セールで 3547 円、新作ダンジョンズ 2 もお安い",
-      "published_at": "2026-12-18T11:14:39Z",
-      "duration_iso": "PT47S",
-      "duration_seconds": 47,
-      "views": 1066,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Ntaxg9FZxWU"
-    },
-    {
       "video_id": "rgmjndHGvjQ",
       "title": "岸本氏、12 年ぶり『NARUTO』新作連載で「火影になる前の覚悟」を半年で語ろうと力描き",
       "published_at": "2026-12-19T09:23:03Z",
@@ -650,7 +639,7 @@
       "published_at": "2026-12-19T06:23:24Z",
       "duration_iso": "PT31S",
       "duration_seconds": 31,
-      "views": 1051,
+      "views": 1052,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=IWvNMPwvvcs"
@@ -661,7 +650,7 @@
       "published_at": "2026-12-18T18:46:02Z",
       "duration_iso": "PT36S",
       "duration_seconds": 36,
-      "views": 1050,
+      "views": 1052,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
@@ -683,7 +672,7 @@
       "published_at": "2026-12-20T09:26:02Z",
       "duration_iso": "PT34S",
       "duration_seconds": 34,
-      "views": 1002,
+      "views": 1003,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=LcVoa7p0dJQ"
@@ -694,7 +683,7 @@
       "published_at": "2026-12-26T09:52:41Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 998,
+      "views": 999,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ftvx9htxLYg"
@@ -711,15 +700,26 @@
       "url": "https://www.youtube.com/watch?v=0owHfgbWeP4"
     },
     {
-      "video_id": "OVAA0SIC05U",
-      "title": "ドラゴンボールチェンジアーツ、ホイポイカプセルからブルマのバイクが変形する！12 月 26 日発売",
-      "published_at": "2026-12-23T07:10:51Z",
-      "duration_iso": "PT37S",
-      "duration_seconds": 37,
-      "views": 850,
-      "likes": 3,
+      "video_id": "e0Ugscz6bIo",
+      "title": "ポケモンカードゲーム30周年、トップ親子がAI活用でデッキ組み方と試合運びを徹底解説",
+      "published_at": "2026-12-28T08:02:57Z",
+      "duration_iso": "PT28S",
+      "duration_seconds": 28,
+      "views": 861,
+      "likes": 1,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
+      "url": "https://www.youtube.com/watch?v=e0Ugscz6bIo"
+    },
+    {
+      "video_id": "YvqnzDNVTy0",
+      "title": "青沼英二氏「時のオカリナデータ」を 1 年で使いきった、3 日間循環と変身システムの意外な発明理由",
+      "published_at": "2026-12-28T20:01:54Z",
+      "duration_iso": "PT25S",
+      "duration_seconds": 25,
+      "views": 856,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=YvqnzDNVTy0"
     }
   ],
   "all_videos": [
@@ -735,17 +735,6 @@
       "url": "https://www.youtube.com/watch?v=-66RPvjvKzo"
     },
     {
-      "video_id": "Ntaxg9FZxWU",
-      "title": "マインクラフト PC 版が年 1 レベルの希少セールで 3547 円、新作ダンジョンズ 2 もお安い",
-      "published_at": "2026-12-18T11:14:39Z",
-      "duration_iso": "PT47S",
-      "duration_seconds": 47,
-      "views": 1066,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Ntaxg9FZxWU"
-    },
-    {
       "video_id": "rgmjndHGvjQ",
       "title": "岸本氏、12 年ぶり『NARUTO』新作連載で「火影になる前の覚悟」を半年で語ろうと力描き",
       "published_at": "2026-12-19T09:23:03Z",
@@ -762,7 +751,7 @@
       "published_at": "2026-12-19T06:23:24Z",
       "duration_iso": "PT31S",
       "duration_seconds": 31,
-      "views": 1051,
+      "views": 1052,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=IWvNMPwvvcs"
@@ -773,7 +762,7 @@
       "published_at": "2026-12-18T18:46:02Z",
       "duration_iso": "PT36S",
       "duration_seconds": 36,
-      "views": 1050,
+      "views": 1052,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
@@ -795,7 +784,7 @@
       "published_at": "2026-12-20T09:26:02Z",
       "duration_iso": "PT34S",
       "duration_seconds": 34,
-      "views": 1002,
+      "views": 1003,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=LcVoa7p0dJQ"
@@ -806,7 +795,7 @@
       "published_at": "2026-12-26T09:52:41Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 998,
+      "views": 999,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ftvx9htxLYg"
@@ -823,15 +812,48 @@
       "url": "https://www.youtube.com/watch?v=0owHfgbWeP4"
     },
     {
+      "video_id": "e0Ugscz6bIo",
+      "title": "ポケモンカードゲーム30周年、トップ親子がAI活用でデッキ組み方と試合運びを徹底解説",
+      "published_at": "2026-12-28T08:02:57Z",
+      "duration_iso": "PT28S",
+      "duration_seconds": 28,
+      "views": 861,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=e0Ugscz6bIo"
+    },
+    {
+      "video_id": "YvqnzDNVTy0",
+      "title": "青沼英二氏「時のオカリナデータ」を 1 年で使いきった、3 日間循環と変身システムの意外な発明理由",
+      "published_at": "2026-12-28T20:01:54Z",
+      "duration_iso": "PT25S",
+      "duration_seconds": 25,
+      "views": 856,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=YvqnzDNVTy0"
+    },
+    {
       "video_id": "OVAA0SIC05U",
       "title": "ドラゴンボールチェンジアーツ、ホイポイカプセルからブルマのバイクが変形する！12 月 26 日発売",
       "published_at": "2026-12-23T07:10:51Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 850,
+      "views": 856,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
+    },
+    {
+      "video_id": "FmBGlG0FuTk",
+      "title": "ビルスの星に現れた謎の存在は、第六宇宙の破壊神だった！『ドラゴンボール超 ビルス』第 12 話「第六宇宙の破壊神",
+      "published_at": "2026-12-28T02:58:33Z",
+      "duration_iso": "PT33S",
+      "duration_seconds": 33,
+      "views": 850,
+      "likes": 4,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=FmBGlG0FuTk"
     },
     {
       "video_id": "8TbCV_lM0eo",
@@ -850,7 +872,7 @@
       "published_at": "2026-12-18T15:55:32Z",
       "duration_iso": "PT12S",
       "duration_seconds": 12,
-      "views": 718,
+      "views": 734,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=E1JJ-w-xx60"
@@ -867,37 +889,15 @@
       "url": "https://www.youtube.com/watch?v=ft2ywkiY45Q"
     },
     {
-      "video_id": "Y0sWyhQcAgU",
-      "title": "どうぶつの森 チョコボックスにジュンなど 8 体とビスケットが隠されています！",
-      "published_at": "2026-12-18T13:22:09Z",
-      "duration_iso": "PT34S",
-      "duration_seconds": 34,
-      "views": 653,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Y0sWyhQcAgU"
-    },
-    {
       "video_id": "4HNNQIEG9uc",
       "title": "モンスターハンター尻尾チャームコレクション、2027 年 5 月発売！リオレウスなど全 8 種の食玩",
       "published_at": "2026-12-21T02:14:48Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 573,
+      "views": 574,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=4HNNQIEG9uc"
-    },
-    {
-      "video_id": "e0Ugscz6bIo",
-      "title": "ポケモンカードゲーム30周年、トップ親子がAI活用でデッキ組み方と試合運びを徹底解説",
-      "published_at": "2026-12-28T08:02:57Z",
-      "duration_iso": "PT28S",
-      "duration_seconds": 28,
-      "views": 551,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=e0Ugscz6bIo"
     },
     {
       "video_id": "42Ony6IK6Bo",
@@ -905,21 +905,10 @@
       "published_at": "2026-12-20T15:14:57Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 543,
+      "views": 544,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=42Ony6IK6Bo"
-    },
-    {
-      "video_id": "FmBGlG0FuTk",
-      "title": "ビルスの星に現れた謎の存在は、第六宇宙の破壊神だった！『ドラゴンボール超 ビルス』第 12 話「第六宇宙の破壊神",
-      "published_at": "2026-12-28T02:58:33Z",
-      "duration_iso": "PT33S",
-      "duration_seconds": 33,
-      "views": 495,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=FmBGlG0FuTk"
     },
     {
       "video_id": "S_ZJr_w7n6k",
@@ -927,7 +916,7 @@
       "published_at": "2026-12-21T22:11:44Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 479,
+      "views": 483,
       "likes": 0,
       "comments": 1,
       "url": "https://www.youtube.com/watch?v=S_ZJr_w7n6k"
@@ -938,7 +927,7 @@
       "published_at": "2026-12-22T16:46:30Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 302,
+      "views": 308,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=X788ZTKK36I"
@@ -949,7 +938,7 @@
       "published_at": "2026-12-19T15:06:20Z",
       "duration_iso": "PT16S",
       "duration_seconds": 16,
-      "views": 300,
+      "views": 302,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=RT59pYy_1IY"
@@ -1015,7 +1004,7 @@
       "published_at": "2026-12-22T10:12:18Z",
       "duration_iso": "PT44S",
       "duration_seconds": 44,
-      "views": 230,
+      "views": 231,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=bLFwqJpKL8I"
@@ -1043,23 +1032,12 @@
       "url": "https://www.youtube.com/watch?v=Ta2hI6NbXSw"
     },
     {
-      "video_id": "tW0v5W1d_Bk",
-      "title": "マリオパロディのドーナツ巨大化！『ジュマンジ／オープンワールド』最終予告が公開",
-      "published_at": "2026-12-18T09:48:41Z",
-      "duration_iso": "PT34S",
-      "duration_seconds": 34,
-      "views": 213,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=tW0v5W1d_Bk"
-    },
-    {
       "video_id": "yYZS5ESveC8",
       "title": "乃木坂配信中 伊藤理々杏ラスト！山下美月とポケモンルームで挑む卒業記念のポケカ開封【りりした】",
       "published_at": "2026-12-21T18:49:52Z",
       "duration_iso": "PT18S",
       "duration_seconds": 18,
-      "views": 169,
+      "views": 172,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=yYZS5ESveC8"
@@ -1070,7 +1048,7 @@
       "published_at": "2026-12-26T03:16:19Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 139,
+      "views": 140,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=QvnK3MVz5t4"
@@ -1114,7 +1092,7 @@
       "published_at": "2026-12-20T10:52:37Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 113,
+      "views": 114,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=9wCe9uBK-Q0"
@@ -1125,7 +1103,7 @@
       "published_at": "2026-12-23T20:09:25Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 108,
+      "views": 109,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=RQXhLVM06vk"
@@ -1197,6 +1175,17 @@
       "url": "https://www.youtube.com/watch?v=rt1AY52jRKo"
     },
     {
+      "video_id": "wovHqGgJZdg",
+      "title": "18 歳の西尾俐那さんは、指の本数が増えるような大雑把な注文をかけ、人間の発想にない不思議",
+      "published_at": "2026-12-29T11:05:35Z",
+      "duration_iso": "PT24S",
+      "duration_seconds": 24,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=wovHqGgJZdg"
+    },
+    {
       "video_id": "pubNC2TehCc",
       "title": "実写映画『ゼルダの伝説』日本公開が 1 日前倒し！2027 年 4 月 29 日",
       "published_at": "2026-12-24T07:27:31Z",
@@ -1206,6 +1195,17 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=pubNC2TehCc"
+    },
+    {
+      "video_id": "rofKJiiUPkQ",
+      "title": "好印象を持たれやすい人の会話の特徴",
+      "published_at": "2026-12-29T03:24:57Z",
+      "duration_iso": "PT4M47S",
+      "duration_seconds": 287,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=rofKJiiUPkQ"
     },
     {
       "video_id": "zWTr9VmzZzo",
