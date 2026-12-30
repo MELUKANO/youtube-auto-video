@@ -1,28 +1,18 @@
 {
   "channel_id": "UCatosUXnN66EsQM2EfgPpcQ",
   "channel_title": "ああああ@    ランニング・読書・仕事で人生を変える、マラソンサブスリー目指す",
-  "updated_at_jst": "2026-12-29T22:13:33.110144+09:00",
+  "updated_at_jst": "2026-12-30T21:26:51.676554+09:00",
   "data_sources": {
     "daily_channel_analytics": "YouTube Analytics API",
     "video_metadata_and_statistics": "YouTube Data API"
   },
   "period": {
-    "start": "2026-10-30",
-    "end": "2026-12-28",
+    "start": "2026-10-31",
+    "end": "2026-12-29",
     "timezone": "Asia/Tokyo"
   },
   "daily_data_count": 58,
   "daily_data": [
-    {
-      "day": "2026-10-30",
-      "views": 5564,
-      "watch_minutes": 1050.0,
-      "average_view_seconds": 27.0,
-      "subscribers_gained": 0,
-      "subscribers_lost": 0,
-      "likes": 12,
-      "comments": 0
-    },
     {
       "day": "2026-10-31",
       "views": 2932,
@@ -575,8 +565,8 @@
     },
     {
       "day": "2026-12-25",
-      "views": 313,
-      "watch_minutes": 19.0,
+      "views": 305,
+      "watch_minutes": 18.0,
       "average_view_seconds": 10.0,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
@@ -592,19 +582,29 @@
       "subscribers_lost": 0,
       "likes": 2,
       "comments": 1
+    },
+    {
+      "day": "2026-12-27",
+      "views": 714,
+      "watch_minutes": 47.0,
+      "average_view_seconds": 11.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "likes": 4,
+      "comments": 0
     }
   ],
   "comparison": {
     "comparison_available": false,
     "previous_3_days": [
-      "2026-12-23",
       "2026-12-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "recent_3_days": [
-      "2026-12-26",
       "2026-12-27",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "daily_views_previous_3_days": null,
     "daily_views_last_3_days": null,
@@ -623,6 +623,17 @@
       "url": "https://www.youtube.com/watch?v=-66RPvjvKzo"
     },
     {
+      "video_id": "Yz7bnsw48ms",
+      "title": "ホタルの嫁入り」橘オレコが描く五条悟と夏油傑！進平風の和装イラストで海外ファン大興奮",
+      "published_at": "2026-12-18T18:46:02Z",
+      "duration_iso": "PT36S",
+      "duration_seconds": 36,
+      "views": 1056,
+      "likes": 3,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
+    },
+    {
       "video_id": "rgmjndHGvjQ",
       "title": "岸本氏、12 年ぶり『NARUTO』新作連載で「火影になる前の覚悟」を半年で語ろうと力描き",
       "published_at": "2026-12-19T09:23:03Z",
@@ -643,17 +654,6 @@
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=IWvNMPwvvcs"
-    },
-    {
-      "video_id": "Yz7bnsw48ms",
-      "title": "ホタルの嫁入り」橘オレコが描く五条悟と夏油傑！進平風の和装イラストで海外ファン大興奮",
-      "published_at": "2026-12-18T18:46:02Z",
-      "duration_iso": "PT36S",
-      "duration_seconds": 36,
-      "views": 1052,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
     },
     {
       "video_id": "mKuwDvsrvqM",
@@ -689,23 +689,12 @@
       "url": "https://www.youtube.com/watch?v=ftvx9htxLYg"
     },
     {
-      "video_id": "0owHfgbWeP4",
-      "title": "ゴッドバレー事件、尾田氏スケッチでロジャーら伝説大集合の真実が明かされる",
-      "published_at": "2026-12-20T16:21:10Z",
-      "duration_iso": "PT39S",
-      "duration_seconds": 39,
-      "views": 966,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=0owHfgbWeP4"
-    },
-    {
       "video_id": "e0Ugscz6bIo",
       "title": "ポケモンカードゲーム30周年、トップ親子がAI活用でデッキ組み方と試合運びを徹底解説",
       "published_at": "2026-12-28T08:02:57Z",
       "duration_iso": "PT28S",
       "duration_seconds": 28,
-      "views": 861,
+      "views": 996,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=e0Ugscz6bIo"
@@ -716,10 +705,21 @@
       "published_at": "2026-12-28T20:01:54Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 856,
-      "likes": 1,
+      "views": 989,
+      "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=YvqnzDNVTy0"
+    },
+    {
+      "video_id": "0owHfgbWeP4",
+      "title": "ゴッドバレー事件、尾田氏スケッチでロジャーら伝説大集合の真実が明かされる",
+      "published_at": "2026-12-20T16:21:10Z",
+      "duration_iso": "PT39S",
+      "duration_seconds": 39,
+      "views": 966,
+      "likes": 2,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=0owHfgbWeP4"
     }
   ],
   "all_videos": [
@@ -735,6 +735,17 @@
       "url": "https://www.youtube.com/watch?v=-66RPvjvKzo"
     },
     {
+      "video_id": "Yz7bnsw48ms",
+      "title": "ホタルの嫁入り」橘オレコが描く五条悟と夏油傑！進平風の和装イラストで海外ファン大興奮",
+      "published_at": "2026-12-18T18:46:02Z",
+      "duration_iso": "PT36S",
+      "duration_seconds": 36,
+      "views": 1056,
+      "likes": 3,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
+    },
+    {
       "video_id": "rgmjndHGvjQ",
       "title": "岸本氏、12 年ぶり『NARUTO』新作連載で「火影になる前の覚悟」を半年で語ろうと力描き",
       "published_at": "2026-12-19T09:23:03Z",
@@ -755,17 +766,6 @@
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=IWvNMPwvvcs"
-    },
-    {
-      "video_id": "Yz7bnsw48ms",
-      "title": "ホタルの嫁入り」橘オレコが描く五条悟と夏油傑！進平風の和装イラストで海外ファン大興奮",
-      "published_at": "2026-12-18T18:46:02Z",
-      "duration_iso": "PT36S",
-      "duration_seconds": 36,
-      "views": 1052,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
     },
     {
       "video_id": "mKuwDvsrvqM",
@@ -801,6 +801,28 @@
       "url": "https://www.youtube.com/watch?v=ftvx9htxLYg"
     },
     {
+      "video_id": "e0Ugscz6bIo",
+      "title": "ポケモンカードゲーム30周年、トップ親子がAI活用でデッキ組み方と試合運びを徹底解説",
+      "published_at": "2026-12-28T08:02:57Z",
+      "duration_iso": "PT28S",
+      "duration_seconds": 28,
+      "views": 996,
+      "likes": 1,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=e0Ugscz6bIo"
+    },
+    {
+      "video_id": "YvqnzDNVTy0",
+      "title": "青沼英二氏「時のオカリナデータ」を 1 年で使いきった、3 日間循環と変身システムの意外な発明理由",
+      "published_at": "2026-12-28T20:01:54Z",
+      "duration_iso": "PT25S",
+      "duration_seconds": 25,
+      "views": 989,
+      "likes": 2,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=YvqnzDNVTy0"
+    },
+    {
       "video_id": "0owHfgbWeP4",
       "title": "ゴッドバレー事件、尾田氏スケッチでロジャーら伝説大集合の真実が明かされる",
       "published_at": "2026-12-20T16:21:10Z",
@@ -812,34 +834,12 @@
       "url": "https://www.youtube.com/watch?v=0owHfgbWeP4"
     },
     {
-      "video_id": "e0Ugscz6bIo",
-      "title": "ポケモンカードゲーム30周年、トップ親子がAI活用でデッキ組み方と試合運びを徹底解説",
-      "published_at": "2026-12-28T08:02:57Z",
-      "duration_iso": "PT28S",
-      "duration_seconds": 28,
-      "views": 861,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=e0Ugscz6bIo"
-    },
-    {
-      "video_id": "YvqnzDNVTy0",
-      "title": "青沼英二氏「時のオカリナデータ」を 1 年で使いきった、3 日間循環と変身システムの意外な発明理由",
-      "published_at": "2026-12-28T20:01:54Z",
-      "duration_iso": "PT25S",
-      "duration_seconds": 25,
-      "views": 856,
-      "likes": 1,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=YvqnzDNVTy0"
-    },
-    {
       "video_id": "OVAA0SIC05U",
       "title": "ドラゴンボールチェンジアーツ、ホイポイカプセルからブルマのバイクが変形する！12 月 26 日発売",
       "published_at": "2026-12-23T07:10:51Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 856,
+      "views": 855,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
@@ -865,17 +865,6 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=8TbCV_lM0eo"
-    },
-    {
-      "video_id": "E1JJ-w-xx60",
-      "title": "植松伸夫×ケルト音楽『ファイナルファンタジー』名曲新解釈公演決定！",
-      "published_at": "2026-12-18T15:55:32Z",
-      "duration_iso": "PT12S",
-      "duration_seconds": 12,
-      "views": 734,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=E1JJ-w-xx60"
     },
     {
       "video_id": "ft2ywkiY45Q",
@@ -905,7 +894,7 @@
       "published_at": "2026-12-20T15:14:57Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 544,
+      "views": 545,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=42Ony6IK6Bo"
@@ -916,7 +905,7 @@
       "published_at": "2026-12-21T22:11:44Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 483,
+      "views": 490,
       "likes": 0,
       "comments": 1,
       "url": "https://www.youtube.com/watch?v=S_ZJr_w7n6k"
@@ -927,7 +916,7 @@
       "published_at": "2026-12-22T16:46:30Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 308,
+      "views": 311,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=X788ZTKK36I"
@@ -938,7 +927,7 @@
       "published_at": "2026-12-19T15:06:20Z",
       "duration_iso": "PT16S",
       "duration_seconds": 16,
-      "views": 302,
+      "views": 304,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=RT59pYy_1IY"
@@ -977,17 +966,6 @@
       "url": "https://www.youtube.com/watch?v=-DD2BfgXLng"
     },
     {
-      "video_id": "pJaTfxC7qtk",
-      "title": "呪術廻戦』第3期コラボ時計全7種、ソラーで日本製2万8600円！",
-      "published_at": "2026-12-18T17:00:13Z",
-      "duration_iso": "PT27S",
-      "duration_seconds": 27,
-      "views": 269,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=pJaTfxC7qtk"
-    },
-    {
       "video_id": "GjORLwHoUP0",
       "title": "鬼滅の刃一番くじ「遊郭編」宇髄天元や妓夫太郎、2026 年 12 月発売決定！",
       "published_at": "2026-12-21T07:20:18Z",
@@ -1004,7 +982,7 @@
       "published_at": "2026-12-22T10:12:18Z",
       "duration_iso": "PT44S",
       "duration_seconds": 44,
-      "views": 231,
+      "views": 232,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=bLFwqJpKL8I"
@@ -1037,7 +1015,7 @@
       "published_at": "2026-12-21T18:49:52Z",
       "duration_iso": "PT18S",
       "duration_seconds": 18,
-      "views": 172,
+      "views": 179,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=yYZS5ESveC8"
@@ -1059,7 +1037,7 @@
       "published_at": "2026-12-27T02:35:30Z",
       "duration_iso": "PT28S",
       "duration_seconds": 28,
-      "views": 137,
+      "views": 136,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=H2lJHLIgFmY"
@@ -1070,7 +1048,7 @@
       "published_at": "2026-12-22T12:41:36Z",
       "duration_iso": "PT36S",
       "duration_seconds": 36,
-      "views": 130,
+      "views": 131,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=3IHbAf6iGAU"
@@ -1092,7 +1070,7 @@
       "published_at": "2026-12-20T10:52:37Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 114,
+      "views": 115,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=9wCe9uBK-Q0"
@@ -1114,10 +1092,21 @@
       "published_at": "2026-12-23T09:57:35Z",
       "duration_iso": "PT29S",
       "duration_seconds": 29,
-      "views": 98,
+      "views": 99,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=w32E04srNZY"
+    },
+    {
+      "video_id": "95rMcZ03jAU",
+      "title": "おきなわ応援ポケモン「ガーディ」がゆいレールで謎解き！12 月 24 日販売開始",
+      "published_at": "2026-12-30T10:51:20Z",
+      "duration_iso": "PT27S",
+      "duration_seconds": 27,
+      "views": 84,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=95rMcZ03jAU"
     },
     {
       "video_id": "vpGMQUuVGNA",
@@ -1140,6 +1129,17 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=t6NDXvI6i2g"
+    },
+    {
+      "video_id": "wovHqGgJZdg",
+      "title": "18 歳の西尾俐那さんは、指の本数が増えるような大雑把な注文をかけ、人間の発想にない不思議",
+      "published_at": "2026-12-29T11:05:35Z",
+      "duration_iso": "PT24S",
+      "duration_seconds": 24,
+      "views": 68,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=wovHqGgJZdg"
     },
     {
       "video_id": "fVkgVMUeVRs",
@@ -1169,21 +1169,10 @@
       "published_at": "2026-12-24T03:30:50Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 52,
+      "views": 54,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=rt1AY52jRKo"
-    },
-    {
-      "video_id": "wovHqGgJZdg",
-      "title": "18 歳の西尾俐那さんは、指の本数が増えるような大雑把な注文をかけ、人間の発想にない不思議",
-      "published_at": "2026-12-29T11:05:35Z",
-      "duration_iso": "PT24S",
-      "duration_seconds": 24,
-      "views": 1,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=wovHqGgJZdg"
     },
     {
       "video_id": "pubNC2TehCc",
@@ -1195,6 +1184,17 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=pubNC2TehCc"
+    },
+    {
+      "video_id": "Jk6uQbBI4Lk",
+      "title": "初デートで大切にしたい5つのこと",
+      "published_at": "2026-12-30T01:48:08Z",
+      "duration_iso": "PT3M23S",
+      "duration_seconds": 203,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=Jk6uQbBI4Lk"
     },
     {
       "video_id": "rofKJiiUPkQ",
