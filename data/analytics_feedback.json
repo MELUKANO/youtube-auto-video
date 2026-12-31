@@ -1,28 +1,18 @@
 {
   "channel_id": "UCatosUXnN66EsQM2EfgPpcQ",
   "channel_title": "ああああ@    ランニング・読書・仕事で人生を変える、マラソンサブスリー目指す",
-  "updated_at_jst": "2026-12-30T21:26:51.676554+09:00",
+  "updated_at_jst": "2026-12-31T21:49:03.425800+09:00",
   "data_sources": {
     "daily_channel_analytics": "YouTube Analytics API",
     "video_metadata_and_statistics": "YouTube Data API"
   },
   "period": {
-    "start": "2026-10-31",
-    "end": "2026-12-29",
+    "start": "2026-11-01",
+    "end": "2026-12-30",
     "timezone": "Asia/Tokyo"
   },
   "daily_data_count": 58,
   "daily_data": [
-    {
-      "day": "2026-10-31",
-      "views": 2932,
-      "watch_minutes": 322.0,
-      "average_view_seconds": 15.0,
-      "subscribers_gained": 0,
-      "subscribers_lost": 0,
-      "likes": 9,
-      "comments": 0
-    },
     {
       "day": "2026-11-01",
       "views": 3913,
@@ -575,7 +565,7 @@
     },
     {
       "day": "2026-12-26",
-      "views": 1064,
+      "views": 1061,
       "watch_minutes": 76.0,
       "average_view_seconds": 12.0,
       "subscribers_gained": 0,
@@ -592,19 +582,29 @@
       "subscribers_lost": 0,
       "likes": 4,
       "comments": 0
+    },
+    {
+      "day": "2026-12-28",
+      "views": 2199,
+      "watch_minutes": 156.0,
+      "average_view_seconds": 13.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "likes": 2,
+      "comments": 0
     }
   ],
   "comparison": {
     "comparison_available": false,
     "previous_3_days": [
-      "2026-12-24",
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ],
     "recent_3_days": [
-      "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "daily_views_previous_3_days": null,
     "daily_views_last_3_days": null,
@@ -623,17 +623,6 @@
       "url": "https://www.youtube.com/watch?v=-66RPvjvKzo"
     },
     {
-      "video_id": "Yz7bnsw48ms",
-      "title": "ホタルの嫁入り」橘オレコが描く五条悟と夏油傑！進平風の和装イラストで海外ファン大興奮",
-      "published_at": "2026-12-18T18:46:02Z",
-      "duration_iso": "PT36S",
-      "duration_seconds": 36,
-      "views": 1056,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
-    },
-    {
       "video_id": "rgmjndHGvjQ",
       "title": "岸本氏、12 年ぶり『NARUTO』新作連載で「火影になる前の覚悟」を半年で語ろうと力描き",
       "published_at": "2026-12-19T09:23:03Z",
@@ -683,7 +672,7 @@
       "published_at": "2026-12-26T09:52:41Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 999,
+      "views": 1000,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ftvx9htxLYg"
@@ -694,7 +683,7 @@
       "published_at": "2026-12-28T08:02:57Z",
       "duration_iso": "PT28S",
       "duration_seconds": 28,
-      "views": 996,
+      "views": 997,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=e0Ugscz6bIo"
@@ -705,7 +694,7 @@
       "published_at": "2026-12-28T20:01:54Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 989,
+      "views": 990,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=YvqnzDNVTy0"
@@ -720,6 +709,17 @@
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=0owHfgbWeP4"
+    },
+    {
+      "video_id": "OVAA0SIC05U",
+      "title": "ドラゴンボールチェンジアーツ、ホイポイカプセルからブルマのバイクが変形する！12 月 26 日発売",
+      "published_at": "2026-12-23T07:10:51Z",
+      "duration_iso": "PT37S",
+      "duration_seconds": 37,
+      "views": 855,
+      "likes": 3,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
     }
   ],
   "all_videos": [
@@ -735,17 +735,6 @@
       "url": "https://www.youtube.com/watch?v=-66RPvjvKzo"
     },
     {
-      "video_id": "Yz7bnsw48ms",
-      "title": "ホタルの嫁入り」橘オレコが描く五条悟と夏油傑！進平風の和装イラストで海外ファン大興奮",
-      "published_at": "2026-12-18T18:46:02Z",
-      "duration_iso": "PT36S",
-      "duration_seconds": 36,
-      "views": 1056,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Yz7bnsw48ms"
-    },
-    {
       "video_id": "rgmjndHGvjQ",
       "title": "岸本氏、12 年ぶり『NARUTO』新作連載で「火影になる前の覚悟」を半年で語ろうと力描き",
       "published_at": "2026-12-19T09:23:03Z",
@@ -795,7 +784,7 @@
       "published_at": "2026-12-26T09:52:41Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 999,
+      "views": 1000,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ftvx9htxLYg"
@@ -806,7 +795,7 @@
       "published_at": "2026-12-28T08:02:57Z",
       "duration_iso": "PT28S",
       "duration_seconds": 28,
-      "views": 996,
+      "views": 997,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=e0Ugscz6bIo"
@@ -817,7 +806,7 @@
       "published_at": "2026-12-28T20:01:54Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 989,
+      "views": 990,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=YvqnzDNVTy0"
@@ -850,7 +839,7 @@
       "published_at": "2026-12-28T02:58:33Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 850,
+      "views": 851,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=FmBGlG0FuTk"
@@ -894,7 +883,7 @@
       "published_at": "2026-12-20T15:14:57Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 545,
+      "views": 546,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=42Ony6IK6Bo"
@@ -905,7 +894,7 @@
       "published_at": "2026-12-21T22:11:44Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 490,
+      "views": 491,
       "likes": 0,
       "comments": 1,
       "url": "https://www.youtube.com/watch?v=S_ZJr_w7n6k"
@@ -916,7 +905,7 @@
       "published_at": "2026-12-22T16:46:30Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 311,
+      "views": 321,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=X788ZTKK36I"
@@ -927,7 +916,7 @@
       "published_at": "2026-12-19T15:06:20Z",
       "duration_iso": "PT16S",
       "duration_seconds": 16,
-      "views": 304,
+      "views": 305,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=RT59pYy_1IY"
@@ -1015,7 +1004,7 @@
       "published_at": "2026-12-21T18:49:52Z",
       "duration_iso": "PT18S",
       "duration_seconds": 18,
-      "views": 179,
+      "views": 181,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=yYZS5ESveC8"
@@ -1026,7 +1015,7 @@
       "published_at": "2026-12-26T03:16:19Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 140,
+      "views": 141,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=QvnK3MVz5t4"
@@ -1070,8 +1059,8 @@
       "published_at": "2026-12-20T10:52:37Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 115,
-      "likes": 0,
+      "views": 117,
+      "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=9wCe9uBK-Q0"
     },
@@ -1081,7 +1070,7 @@
       "published_at": "2026-12-23T20:09:25Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 109,
+      "views": 110,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=RQXhLVM06vk"
@@ -1092,7 +1081,7 @@
       "published_at": "2026-12-23T09:57:35Z",
       "duration_iso": "PT29S",
       "duration_seconds": 29,
-      "views": 99,
+      "views": 100,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=w32E04srNZY"
@@ -1103,7 +1092,7 @@
       "published_at": "2026-12-30T10:51:20Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 84,
+      "views": 92,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=95rMcZ03jAU"
@@ -1169,10 +1158,21 @@
       "published_at": "2026-12-24T03:30:50Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 54,
+      "views": 55,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=rt1AY52jRKo"
+    },
+    {
+      "video_id": "ltcsqlFFaik",
+      "title": "長続きするカップルに共通するコミュニケーション",
+      "published_at": "2026-12-31T01:31:55Z",
+      "duration_iso": "PT3M34S",
+      "duration_seconds": 214,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=ltcsqlFFaik"
     },
     {
       "video_id": "pubNC2TehCc",
