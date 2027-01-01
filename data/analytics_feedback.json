@@ -1,28 +1,18 @@
 {
   "channel_id": "UCatosUXnN66EsQM2EfgPpcQ",
   "channel_title": "ああああ@    ランニング・読書・仕事で人生を変える、マラソンサブスリー目指す",
-  "updated_at_jst": "2026-12-31T21:49:03.425800+09:00",
+  "updated_at_jst": "2027-01-01T22:19:01.975478+09:00",
   "data_sources": {
     "daily_channel_analytics": "YouTube Analytics API",
     "video_metadata_and_statistics": "YouTube Data API"
   },
   "period": {
-    "start": "2026-11-01",
-    "end": "2026-12-30",
+    "start": "2026-11-02",
+    "end": "2026-12-31",
     "timezone": "Asia/Tokyo"
   },
   "daily_data_count": 58,
   "daily_data": [
-    {
-      "day": "2026-11-01",
-      "views": 3913,
-      "watch_minutes": 375.0,
-      "average_view_seconds": 16.0,
-      "subscribers_gained": 0,
-      "subscribers_lost": 0,
-      "likes": 10,
-      "comments": 0
-    },
     {
       "day": "2026-11-02",
       "views": 5954,
@@ -575,7 +565,7 @@
     },
     {
       "day": "2026-12-27",
-      "views": 714,
+      "views": 704,
       "watch_minutes": 47.0,
       "average_view_seconds": 11.0,
       "subscribers_gained": 0,
@@ -592,19 +582,29 @@
       "subscribers_lost": 0,
       "likes": 2,
       "comments": 0
+    },
+    {
+      "day": "2026-12-29",
+      "views": 459,
+      "watch_minutes": 41.0,
+      "average_view_seconds": 16.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "likes": 1,
+      "comments": 0
     }
   ],
   "comparison": {
     "comparison_available": false,
     "previous_3_days": [
-      "2026-12-25",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ],
     "recent_3_days": [
-      "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "daily_views_previous_3_days": null,
     "daily_views_last_3_days": null,
@@ -672,7 +672,7 @@
       "published_at": "2026-12-26T09:52:41Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 1000,
+      "views": 1002,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ftvx9htxLYg"
@@ -683,7 +683,7 @@
       "published_at": "2026-12-28T08:02:57Z",
       "duration_iso": "PT28S",
       "duration_seconds": 28,
-      "views": 997,
+      "views": 998,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=e0Ugscz6bIo"
@@ -716,7 +716,7 @@
       "published_at": "2026-12-23T07:10:51Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 855,
+      "views": 856,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
@@ -784,7 +784,7 @@
       "published_at": "2026-12-26T09:52:41Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 1000,
+      "views": 1002,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ftvx9htxLYg"
@@ -795,7 +795,7 @@
       "published_at": "2026-12-28T08:02:57Z",
       "duration_iso": "PT28S",
       "duration_seconds": 28,
-      "views": 997,
+      "views": 998,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=e0Ugscz6bIo"
@@ -828,7 +828,7 @@
       "published_at": "2026-12-23T07:10:51Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 855,
+      "views": 856,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
@@ -839,7 +839,7 @@
       "published_at": "2026-12-28T02:58:33Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 851,
+      "views": 850,
       "likes": 4,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=FmBGlG0FuTk"
@@ -850,7 +850,7 @@
       "published_at": "2026-12-21T20:27:21Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 788,
+      "views": 790,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=8TbCV_lM0eo"
@@ -894,7 +894,7 @@
       "published_at": "2026-12-21T22:11:44Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 491,
+      "views": 493,
       "likes": 0,
       "comments": 1,
       "url": "https://www.youtube.com/watch?v=S_ZJr_w7n6k"
@@ -905,7 +905,7 @@
       "published_at": "2026-12-22T16:46:30Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 321,
+      "views": 327,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=X788ZTKK36I"
@@ -931,17 +931,6 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=0K58SGX11FE"
-    },
-    {
-      "video_id": "hxLIyzmGo8E",
-      "title": "週刊少年ジャンプ賞審査員が呪術廻戦とヒロアカを描く絵は神の域か？",
-      "published_at": "2026-12-19T02:17:58Z",
-      "duration_iso": "PT15S",
-      "duration_seconds": 15,
-      "views": 296,
-      "likes": 2,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=hxLIyzmGo8E"
     },
     {
       "video_id": "-DD2BfgXLng",
@@ -1015,7 +1004,7 @@
       "published_at": "2026-12-26T03:16:19Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 141,
+      "views": 145,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=QvnK3MVz5t4"
@@ -1070,7 +1059,7 @@
       "published_at": "2026-12-23T20:09:25Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 110,
+      "views": 111,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=RQXhLVM06vk"
@@ -1092,7 +1081,7 @@
       "published_at": "2026-12-30T10:51:20Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 92,
+      "views": 93,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=95rMcZ03jAU"
@@ -1184,6 +1173,17 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=pubNC2TehCc"
+    },
+    {
+      "video_id": "OWp6zdvjikY",
+      "title": "相手の気持ちを尊重しながら好意を伝える方法",
+      "published_at": "2027-01-01T01:49:09Z",
+      "duration_iso": "PT3M54S",
+      "duration_seconds": 234,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=OWp6zdvjikY"
     },
     {
       "video_id": "Jk6uQbBI4Lk",
