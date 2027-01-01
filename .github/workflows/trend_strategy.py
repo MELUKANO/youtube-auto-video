@@ -352,10 +352,9 @@ def topic_grams(text):
     return grams
 
 
+
 def is_recent(candidate, previous_history):
     title = normalize(candidate.get("title", ""))
-    summary = normalize(candidate.get("summary", ""))
-    combined = title + summary
 
     if not title:
         return True
@@ -371,7 +370,6 @@ def is_recent(candidate, previous_history):
         )
     )
 
-    candidate_grams = topic_grams(combined)
     now = datetime.now(JST)
 
     for previous in previous_history:
@@ -379,53 +377,28 @@ def is_recent(candidate, previous_history):
             previous.get("topic", "")
         )
 
-        old_summary = normalize(
-            previous.get("summary", "")
-        )
-
-        old_combined = old_title + old_summary
-
         old_url = str(
             previous.get("link", "")
         ).split("?")[0].rstrip("/")
 
         # 同じ記事URLは再投稿しない
         if candidate_url and old_url and candidate_url == old_url:
-            print("DUPLICATE URL:", candidate.get("title", "")[:80])
+            print("DUPLICATE URL:", title[:80])
             return True
 
         if not old_title:
             continue
 
-        # タイトルがほぼ同じ
-        if (
-            title in old_title
-            or old_title in title
-            or SequenceMatcher(
-                None, title, old_title
-            ).ratio() >= 0.78
-        ):
-            print("DUPLICATE TITLE:", candidate.get("title", "")[:80])
+        # タイトルがほぼ同じ場合だけ重複扱い
+        similarity = SequenceMatcher(
+            None, title, old_title
+        ).ratio()
+
+        if similarity >= 0.90:
+            print("DUPLICATE TITLE:", title[:80])
             return True
 
-        # タイトルと記事要約の内容が似ている
-        old_grams = topic_grams(old_combined)
-        shared = candidate_grams & old_grams
-
-        overlap = len(shared) / max(
-            1,
-            min(len(candidate_grams), len(old_grams))
-        )
-
-        if len(shared) >= 20 and overlap >= 0.22:
-            print(
-                "DUPLICATE CONTENT:",
-                candidate.get("title", "")[:80],
-                round(overlap, 3)
-            )
-            return True
-
-        # 同じ作品への投稿が48時間以内に集中しないようにする
+        # 同じ作品への投稿が48時間以内に集中するのを防ぐ
         old_franchises = set(
             previous.get(
                 "franchises",
@@ -450,13 +423,11 @@ def is_recent(candidate, previous_history):
                 and candidate_franchises
                 and candidate_franchises & old_franchises
             ):
-                print(
-                    "FRANCHISE ROTATION:",
-                    candidate.get("title", "")[:80]
-                )
+                print("FRANCHISE ROTATION:", title[:80])
                 return True
 
     return False
+
 
 
 def main():
@@ -739,18 +710,12 @@ def main():
         len(source_ready_candidates)
     )
 
-    cutoff = datetime.now(JST) - timedelta(days=30)
-
-    recent_history = []
-
-    for record in history[-300:]:
-        if not isinstance(record, dict):
-            continue
-
-        old_date = parse_date(record.get("date", ""))
-
-        if old_date and old_date.astimezone(JST) >= cutoff:
-            recent_history.append(record)
+    # 重複チェックは直近7件だけを対象にする
+    recent_history = [
+        record
+        for record in history[-7:]
+        if isinstance(record, dict)
+    ]
 
     available = [
         item for item in source_ready_candidates
