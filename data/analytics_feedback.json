@@ -1,28 +1,18 @@
 {
   "channel_id": "UCatosUXnN66EsQM2EfgPpcQ",
   "channel_title": "ああああ@    ランニング・読書・仕事で人生を変える、マラソンサブスリー目指す",
-  "updated_at_jst": "2027-01-01T22:19:01.975478+09:00",
+  "updated_at_jst": "2027-01-02T20:51:12.282791+09:00",
   "data_sources": {
     "daily_channel_analytics": "YouTube Analytics API",
     "video_metadata_and_statistics": "YouTube Data API"
   },
   "period": {
-    "start": "2026-11-02",
-    "end": "2026-12-31",
+    "start": "2026-11-03",
+    "end": "2027-01-01",
     "timezone": "Asia/Tokyo"
   },
   "daily_data_count": 58,
   "daily_data": [
-    {
-      "day": "2026-11-02",
-      "views": 5954,
-      "watch_minutes": 1111.0,
-      "average_view_seconds": 29.0,
-      "subscribers_gained": 1,
-      "subscribers_lost": 0,
-      "likes": 15,
-      "comments": 0
-    },
     {
       "day": "2026-11-03",
       "views": 506,
@@ -575,8 +565,8 @@
     },
     {
       "day": "2026-12-28",
-      "views": 2199,
-      "watch_minutes": 156.0,
+      "views": 2187,
+      "watch_minutes": 155.0,
       "average_view_seconds": 13.0,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
@@ -592,19 +582,29 @@
       "subscribers_lost": 0,
       "likes": 1,
       "comments": 0
+    },
+    {
+      "day": "2026-12-30",
+      "views": 158,
+      "watch_minutes": 11.0,
+      "average_view_seconds": 15.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "likes": 0,
+      "comments": 0
     }
   ],
   "comparison": {
     "comparison_available": false,
     "previous_3_days": [
-      "2026-12-26",
       "2026-12-27",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "recent_3_days": [
-      "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "daily_views_previous_3_days": null,
     "daily_views_last_3_days": null,
@@ -623,28 +623,6 @@
       "url": "https://www.youtube.com/watch?v=-66RPvjvKzo"
     },
     {
-      "video_id": "rgmjndHGvjQ",
-      "title": "岸本氏、12 年ぶり『NARUTO』新作連載で「火影になる前の覚悟」を半年で語ろうと力描き",
-      "published_at": "2026-12-19T09:23:03Z",
-      "duration_iso": "PT32S",
-      "duration_seconds": 32,
-      "views": 1055,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=rgmjndHGvjQ"
-    },
-    {
-      "video_id": "IWvNMPwvvcs",
-      "title": "進撃の巨人終了から 5 年、諫山創が別人に？チェックシャツと髭の変化に驚きの声",
-      "published_at": "2026-12-19T06:23:24Z",
-      "duration_iso": "PT31S",
-      "duration_seconds": 31,
-      "views": 1052,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=IWvNMPwvvcs"
-    },
-    {
       "video_id": "mKuwDvsrvqM",
       "title": "ゼルダ実写初映像が任天堂 Direct で公開されるが注意が必要",
       "published_at": "2026-12-20T02:07:55Z",
@@ -694,7 +672,7 @@
       "published_at": "2026-12-28T20:01:54Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 990,
+      "views": 989,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=YvqnzDNVTy0"
@@ -716,10 +694,32 @@
       "published_at": "2026-12-23T07:10:51Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 856,
+      "views": 857,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
+    },
+    {
+      "video_id": "FmBGlG0FuTk",
+      "title": "ビルスの星に現れた謎の存在は、第六宇宙の破壊神だった！『ドラゴンボール超 ビルス』第 12 話「第六宇宙の破壊神",
+      "published_at": "2026-12-28T02:58:33Z",
+      "duration_iso": "PT33S",
+      "duration_seconds": 33,
+      "views": 850,
+      "likes": 4,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=FmBGlG0FuTk"
+    },
+    {
+      "video_id": "8TbCV_lM0eo",
+      "title": "ドラクエスライムのグミにメロンソーダバブルスライムが仲間入り！はぐれメタルもコーラ味",
+      "published_at": "2026-12-21T20:27:21Z",
+      "duration_iso": "PT30S",
+      "duration_seconds": 30,
+      "views": 790,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=8TbCV_lM0eo"
     }
   ],
   "all_videos": [
@@ -735,28 +735,6 @@
       "url": "https://www.youtube.com/watch?v=-66RPvjvKzo"
     },
     {
-      "video_id": "rgmjndHGvjQ",
-      "title": "岸本氏、12 年ぶり『NARUTO』新作連載で「火影になる前の覚悟」を半年で語ろうと力描き",
-      "published_at": "2026-12-19T09:23:03Z",
-      "duration_iso": "PT32S",
-      "duration_seconds": 32,
-      "views": 1055,
-      "likes": 3,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=rgmjndHGvjQ"
-    },
-    {
-      "video_id": "IWvNMPwvvcs",
-      "title": "進撃の巨人終了から 5 年、諫山創が別人に？チェックシャツと髭の変化に驚きの声",
-      "published_at": "2026-12-19T06:23:24Z",
-      "duration_iso": "PT31S",
-      "duration_seconds": 31,
-      "views": 1052,
-      "likes": 4,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=IWvNMPwvvcs"
-    },
-    {
       "video_id": "mKuwDvsrvqM",
       "title": "ゼルダ実写初映像が任天堂 Direct で公開されるが注意が必要",
       "published_at": "2026-12-20T02:07:55Z",
@@ -806,7 +784,7 @@
       "published_at": "2026-12-28T20:01:54Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 990,
+      "views": 989,
       "likes": 2,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=YvqnzDNVTy0"
@@ -828,7 +806,7 @@
       "published_at": "2026-12-23T07:10:51Z",
       "duration_iso": "PT37S",
       "duration_seconds": 37,
-      "views": 856,
+      "views": 857,
       "likes": 3,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=OVAA0SIC05U"
@@ -861,7 +839,7 @@
       "published_at": "2026-12-20T18:25:33Z",
       "duration_iso": "PT36S",
       "duration_seconds": 36,
-      "views": 696,
+      "views": 697,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=ft2ywkiY45Q"
@@ -872,7 +850,7 @@
       "published_at": "2026-12-21T02:14:48Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 574,
+      "views": 576,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=4HNNQIEG9uc"
@@ -883,7 +861,7 @@
       "published_at": "2026-12-20T15:14:57Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 546,
+      "views": 547,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=42Ony6IK6Bo"
@@ -894,7 +872,7 @@
       "published_at": "2026-12-21T22:11:44Z",
       "duration_iso": "PT35S",
       "duration_seconds": 35,
-      "views": 493,
+      "views": 494,
       "likes": 0,
       "comments": 1,
       "url": "https://www.youtube.com/watch?v=S_ZJr_w7n6k"
@@ -905,7 +883,7 @@
       "published_at": "2026-12-22T16:46:30Z",
       "duration_iso": "PT25S",
       "duration_seconds": 25,
-      "views": 327,
+      "views": 330,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=X788ZTKK36I"
@@ -916,7 +894,7 @@
       "published_at": "2026-12-19T15:06:20Z",
       "duration_iso": "PT16S",
       "duration_seconds": 16,
-      "views": 305,
+      "views": 306,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=RT59pYy_1IY"
@@ -1004,7 +982,7 @@
       "published_at": "2026-12-26T03:16:19Z",
       "duration_iso": "PT30S",
       "duration_seconds": 30,
-      "views": 145,
+      "views": 150,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=QvnK3MVz5t4"
@@ -1048,7 +1026,7 @@
       "published_at": "2026-12-20T10:52:37Z",
       "duration_iso": "PT33S",
       "duration_seconds": 33,
-      "views": 117,
+      "views": 119,
       "likes": 1,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=9wCe9uBK-Q0"
@@ -1076,12 +1054,23 @@
       "url": "https://www.youtube.com/watch?v=w32E04srNZY"
     },
     {
+      "video_id": "JZk8P3wUzZo",
+      "title": "第六宇宙の破壊神が第七宇宙のビルスの星にやってくる正体と因縁とは！",
+      "published_at": "2027-01-02T10:24:34Z",
+      "duration_iso": "PT43S",
+      "duration_seconds": 43,
+      "views": 98,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=JZk8P3wUzZo"
+    },
+    {
       "video_id": "95rMcZ03jAU",
       "title": "おきなわ応援ポケモン「ガーディ」がゆいレールで謎解き！12 月 24 日販売開始",
       "published_at": "2026-12-30T10:51:20Z",
       "duration_iso": "PT27S",
       "duration_seconds": 27,
-      "views": 93,
+      "views": 95,
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=95rMcZ03jAU"
@@ -1173,6 +1162,17 @@
       "likes": 0,
       "comments": 0,
       "url": "https://www.youtube.com/watch?v=pubNC2TehCc"
+    },
+    {
+      "video_id": "XfD--B11Jl4",
+      "title": "鬼殺隊が政府非公認？刀鍛冶の里はなぜ誰も知らない真実",
+      "published_at": "2027-01-02T03:41:03Z",
+      "duration_iso": "PT40S",
+      "duration_seconds": 40,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=XfD--B11Jl4"
     },
     {
       "video_id": "OWp6zdvjikY",
